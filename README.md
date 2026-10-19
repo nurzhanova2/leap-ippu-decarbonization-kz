@@ -39,6 +39,7 @@ The project separates verified historical evidence from scenario assumptions. It
 | Activity growth and sensitivity | five growth variants, one-at-a-time analysis | complete |
 | References | 46 entries with DOI where available | checked against Crossref and source PDFs |
 | Full manuscript | abstract, sections 1–5, 11 tables, 7 figures | draft, English and Russian |
+| Research design | research questions, scope and contribution for CRT 2026 | updated |
 
 ## Core methodological rule
 
@@ -68,6 +69,9 @@ For example, Portland-cement output cannot be directly compared with clinker act
 ### 2. Reproduce the journal version
 
 Raw files are kept in `data/raw/`; derived CSV files are kept in `data/processed/`. Scripts read the originals and write outputs separately; they do not modify files in `data/raw/`.
+
+- **Raw data.** The primary files are not distributed with the repository. Download them from the URLs in [`source_registry.csv`](data/metadata/source_registry.csv), save them under the listed `raw_file_path` and check them against the SHA-256 recorded there. The CRT 2026 archive has to be downloaded manually from the UNFCCC website.
+- **Requirements.** Python 3.11 with `openpyxl` and `matplotlib`; `pypdf` and `PyMuPDF` are needed only for the PDF utilities.
 
 ```bash
 python scripts/extract_ippu_emissions.py --inventory crt2026
@@ -120,6 +124,15 @@ The complete source register, coverage and limitations are available in [metadat
 
 The base is the CRT 2026 inventory 2024 base: 22,088 kt CO2eq, 85.6% of IPPU emissions in 2024. The values exclude F-gases, aluminium PFCs, several minor IPPU sources and industrial-combustion emissions. The literature-based factors, the activity-growth variants and the sensitivity analysis are reported in the [manuscript](docs/manuscript_full_en.md) and the [scenario protocol](docs/leap_scenarios_2023_2050_en.md#journal-version-crt-2026-inventory-2024-base).
 
+## Main findings (journal version)
+
+1. **Trend.** According to CRT 2026, IPPU emissions fell from 18,018 kt CO2eq in 1990 to 7,705 kt CO2eq in 1996 and rose to 25,790 kt CO2eq in 2024, 43.1% above 1990. The share of mineral industry rose to 35.8% and that of F-gases to 12.0%.
+2. **Recalculations.** CRT 2026 is lower than CRT 2025 in every year, by 20.8% in 1990, mainly because of sinter; growth from 1996 to 2023 is 210.0% instead of 118.4%. Historical series and model bases are comparable only within one submission.
+3. **Comparability.** In 2021, clinker, lime, crude steel and ferroalloys agree exactly between BNS and the inventory; the differences for pig iron and zinc reflect plant- and stream-level boundaries.
+4. **Scenarios.** From 22,088 kt CO2eq, Moderate reaches 19,418 and 13,896 kt CO2eq and Ambitious 16,072 and 7,236 kt CO2eq in 2030 and 2050. Literature-based factors support the 2050 Moderate level (14,009 kt CO2eq) but imply slower reductions before 2030.
+5. **Category 2.A.4.d.** About one fifth of the avoided emissions (18.0–21.4%) comes from the use of limestone and dolomite, a residual inventory estimate without an identified end use.
+6. **Factors versus growth.** Under plausible activity growth, the remaining-emissions factors matter about 2.5–3 times more than growth in 2050; only growth of physical output of about 3% per year for 26 years reverses this. In 2030, growth matters more.
+
 ## Archived conference version (CRT 2025)
 
 The conference version used CRT 2025 (1990–2023) and the CRT 2025 values for 2023 as a proxy for 2024. Its CSV files, Figures 1–5 and texts are kept unchanged.
@@ -134,10 +147,12 @@ Materials: [conference Results and Discussion draft](docs/manuscript_historical_
 
 ## Remaining work before submission
 
-1. Choose the target journal and convert the reference list from APA 7 to its style.
-2. Clarify the activity data of category 2.A.4.d and its possible overlap with lime production with the inventory compilers.
-3. Perform a final scientific and editorial audit: author details, figure formats and submission requirements.
-4. Optionally, import the CRT 2026 workbook into desktop LEAP and compare the results with the reproduced values.
+1. Add the title page: authors, affiliations, corresponding author, funding, author contributions (CRediT) and conflicts of interest.
+2. Choose the target journal and adapt the manuscript to it: reference style (currently APA 7), length, figure formats and highlights.
+3. Complete the co-author review of the manuscript.
+4. Prepare the repository for the Data availability statement: add `requirements.txt`, update the statuses in the source registry and the BNS–IPPU crosswalk.
+5. Clarify the activity data of category 2.A.4.d and its possible overlap with lime production with the inventory compilers.
+6. Optionally, import the CRT 2026 workbook into desktop LEAP and compare the results with the reproduced values.
 
 ## Use status
 
