@@ -11,16 +11,18 @@ Emissions = activity x intensity x f(t), and x s for 2.A.4.d:
 - f(t): the same Interp() rule as the LEAP expressions (1 in 2024, linear to
   f2030 and f2050); AR5 GWP100 (CO2 = 1, CH4 = 28, N2O = 265).
 
-Growth variants (data/metadata/leap_growth_variants.csv): zero; the 2010-2023
+Growth variants (data/metadata/leap_growth_variants.csv): zero; the 2012-2023
 trend applied to 2030; the official 2025-2029 sector forecast (value added, an
 upper estimate); 1.5% per year to 2050. Half of the official rates to 2050 is
 kept only as a stress test and is reported separately from these variants.
 
-Factor sets: the presented factors (as in the LEAP workbook, including the
-mineral-group factors for 2.A.4) and the literature low, central and high
-factors (2.A.4.a+b and 2.A.4.d at f = 1.00). With zero growth the presented
-set reproduces the main journal scenarios (leap_ippu_scenario_results_
-2024_2050_crt2026.csv); the script stops if it does not.
+Factor sets: the presented factors (as in the LEAP workbook, 2.A.4 at f = 1.00)
+and the literature low, central and high factors (2.A.4.a+b and 2.A.4.d also at
+f = 1.00). With zero growth the presented set reproduces the main journal
+scenarios (leap_ippu_scenario_results_2024_2050_crt2026.csv); the script stops
+if it does not. The mineral-group factors of Table 3 applied to 2.A.4 (the main
+scenarios of the CRT 2026 speaker script) are kept as a sensitivity variant:
+leap_ippu_2a4_mineral_variant_crt2026.csv and the tornado bar for 2.A.4.
 """
 
 from __future__ import annotations
@@ -89,8 +91,15 @@ def load_processes() -> dict[str, dict]:
     growth = {row["process"]: row for row in read("leap_growth_variants.csv")}
     lit = {row["process"]: row for row in read("leap_sensitivity_factors.csv")}
     mineral = params["Other carbonate uses"]
-    mineral_f = {k: (float(mineral[f"{p}_f2030"]), float(mineral[f"{p}_f2050"]))
-                 for k, p in (("Moderate mitigation", "moderate"), ("Ambitious mitigation", "ambitious"))}
+    # Mineral-group factors of Table 3 (2.A.1-2.A.3), used for 2.A.4 only in the sensitivity variant.
+    group_f = {tuple(row[f"{p}_{y}"] for p in ("moderate", "ambitious") for y in ("f2030", "f2050"))
+               for row in params.values() if row["group"] == mineral["group"] and row is not mineral}
+    if len(group_f) != 1:
+        raise SystemExit(f"Mineral branches 2.A.1-2.A.3 have different factors: {group_f}")
+    m30, m50, a30, a50 = map(float, group_f.pop())
+    mineral_f = {"Moderate mitigation": (m30, m50), "Ambitious mitigation": (a30, a50)}
+    presented_a4 = {k: (float(mineral[f"{p}_f2030"]), float(mineral[f"{p}_f2050"]))
+                    for k, p in (("Moderate mitigation", "moderate"), ("Ambitious mitigation", "ambitious"))}
 
     processes = {}
     for name, g in growth.items():
@@ -102,13 +111,14 @@ def load_processes() -> dict[str, dict]:
         else:
             gas, group = "CO2", mineral["group"]
             base_t = 1000 * (a4["2.A.4.d"][BASE_YEAR] if name == A4D else a4["2.A.4.a"][BASE_YEAR] + a4["2.A.4.b"][BASE_YEAR])
-            presented = dict(mineral_f)  # as LEAP branch 349, which carries 2.A.4 as a whole
+            presented = dict(presented_a4)  # as LEAP branch 349, which carries 2.A.4 as a whole
         s = series[g["trend_series"]]
         processes[name] = {
             "category": g["ippu_category"], "group": group, "gas": gas, "base_t": base_t,
             "activity_kt": s[BASE_YEAR], "intensity": base_t / (s[BASE_YEAR] * 1000),
             "activity_unit": "kt CO2 (proxy)" if g["trend_series"].startswith("crt_2a4_co2") else "kt product",
             "series": {y: v for y, v in s.items() if int(g["trend_window_start"]) <= y <= int(g["trend_window_end"])},
+            "series_full": dict(s),
             "growth": g, "literature": lit[name], "presented": presented, "mineral": mineral_f,
         }
     return processes
@@ -163,6 +173,194 @@ def run(processes: dict, factor_set: str, key: str, growth: str, f_overrides: di
                              "activity_unit": proc["activity_unit"], "intensity_t_gas_per_t": round(proc["intensity"], 9),
                              "f": round(f, 6), "emissions_kt_co2eq_ar5": round(kt, 6)})
     return totals
+
+
+def mineral_variant(processes: dict) -> list[dict]:
+    """Presented factors with the mineral-group factors for 2.A.4 (variant) against the main scenarios."""
+    def by_process(key: str, growth: str, overrides: dict | None = None) -> dict:
+        rows = []
+        run(processes, "presented", key, growth, f_overrides=overrides, rows=rows)
+        out = defaultdict(float)
+        for r in rows:
+            out[(r["year"], r["process"])] = r["emissions_kt_co2eq_ar5"]
+            out[(r["year"], r["group"])] += r["emissions_kt_co2eq_ar5"]
+            out[(r["year"], "total")] += r["emissions_kt_co2eq_ar5"]
+        return out
+    out = []
+    for growth in GROWTH_VARIANTS:
+        base = by_process("Baseline", growth)
+        for key in ("Moderate mitigation", "Ambitious mitigation"):
+            main = by_process(key, growth)
+            variant = by_process(key, growth, {n: processes[n]["mineral"][key] for n in (A4AB, A4D)})
+            for year in (2030, 2050):
+                avoided = base[(year, "total")] - variant[(year, "total")]
+                a4 = {n: base[(year, n)] - variant[(year, n)] for n in (A4AB, A4D)}
+                out.append({"scenario": key, "growth_variant": growth, "year": year,
+                            "total_main_kt": round(main[(year, "total")], 1),
+                            "total_2a4_mineral_kt": round(variant[(year, "total")], 1),
+                            "avoided_main_kt": round(base[(year, "total")] - main[(year, "total")], 1),
+                            "avoided_2a4_mineral_kt": round(avoided, 1),
+                            "avoided_metal_kt": round(base[(year, "Metal industry")] - variant[(year, "Metal industry")], 1),
+                            "avoided_mineral_2a4_mineral_kt": round(base[(year, "Mineral industry")] - variant[(year, "Mineral industry")], 1),
+                            "avoided_2A4_kt": round(sum(a4.values()), 1), "avoided_2A4d_kt": round(a4[A4D], 1),
+                            "share_2A4_percent": round(sum(a4.values()) / avoided * 100, 1),
+                            "share_2A4d_percent": round(a4[A4D] / avoided * 100, 1)})
+    return out
+
+
+def presented_vs_literature(processes: dict) -> list[dict]:
+    """Branch-by-branch emissions at zero growth: Moderate vs literature central, Ambitious vs literature low."""
+    pairs = (("Moderate mitigation", "central"), ("Ambitious mitigation", "low"))
+    out = []
+    for year in (2030, 2050):
+        totals = defaultdict(float)
+        for name, proc in processes.items():
+            base = proc["base_t"] / 1000 * GWP[proc["gas"]]
+            row = {"year": year, "process": name, "ippu_category": proc["category"], "base_2024_kt": round(base, 1)}
+            for key, lit in pairs:
+                short = key.split()[0].lower()
+                fp = interp_factor(*factors_for(name, proc, "presented", key, {}), year)
+                fl = interp_factor(*factors_for(name, proc, "literature", lit, {}), year)
+                row |= {f"f_{short}": round(fp, 4), f"{short}_kt": round(base * fp, 1),
+                        f"f_literature_{lit}": round(fl, 4), f"literature_{lit}_kt": round(base * fl, 1),
+                        f"literature_{lit}_minus_{short}_kt": round(base * (fl - fp), 1)}
+                totals[f"{short}_kt"] += base * fp
+                totals[f"literature_{lit}_kt"] += base * fl
+            totals["base_2024_kt"] += base
+            out.append(row)
+        year_rows = [r for r in out if r["year"] == year]
+        for label, prefix in (("Subtotal: other carbonate uses", "2.A.4"), ("Subtotal: iron and steel", "2.C.1"),
+                              ("Subtotal: ferroalloys", "2.C.2")):
+            members = [r for r in year_rows if r["ippu_category"].startswith(prefix)]
+            sub = {"year": year, "process": label, "ippu_category": prefix}
+            for k in members[0]:
+                if k.endswith("_kt"):
+                    sub[k] = round(sum(r[k] for r in members), 1)
+                elif k.startswith("f_"):
+                    sub[k] = ""
+            out.append(sub)
+        total = {"year": year, "process": "Total", "ippu_category": "", "base_2024_kt": round(totals["base_2024_kt"], 1)}
+        for key, lit in pairs:
+            short = key.split()[0].lower()
+            total |= {f"f_{short}": "", f"{short}_kt": round(totals[f"{short}_kt"], 1), f"f_literature_{lit}": "",
+                      f"literature_{lit}_kt": round(totals[f"literature_{lit}_kt"], 1),
+                      f"literature_{lit}_minus_{short}_kt": round(totals[f"literature_{lit}_kt"] - totals[f"{short}_kt"], 1)}
+        out.append(total)
+    return out
+
+
+HISTORY_FIRST = 2012  # cement clinker: 2,026.4 kt (2011) -> 4,411.3 kt (2012), a break not explained in NID 2026
+HISTORY_NOTES = {
+    "Cement clinker": "series homogeneous from 2012; 2011-2012 doubling not explained in NID 2026 (pp. 189-193)",
+    "Glass": "break in 2022 (flat-glass plant); zero growth in the index, as in the trend variant",
+    A4AB: "CO2 used as activity proxy, not physical output; not in the index",
+    A4D: "residual of carbonate sales, CO2 used as activity proxy; not in the index",
+}
+
+
+def historical_growth(processes: dict) -> list[dict]:
+    """Activity growth by branch over HISTORY_FIRST-2024 and an index of physical output.
+
+    The index weights each branch by its share of the 2024 base and sums activity relative to 2024.
+    Branches without physical-output activity data (2.A.4.a+b, 2.A.4.d) are left out and the weights
+    of the others are renormalised; glass is held constant because of the 2022 break. The previous
+    index (2010-2024, all branches as reported) is kept for comparison.
+    """
+    first = HISTORY_FIRST
+    base = {n: p["base_t"] / 1000 * GWP[p["gas"]] for n, p in processes.items()}
+    total = sum(base.values())
+    in_index = [n for n in processes if n not in (A4AB, A4D)]
+    covered = sum(base[n] for n in in_index)
+
+    def index(names, start, constant=()):
+        weight = sum(base[n] for n in names)
+        idx = defaultdict(float)
+        for n in names:
+            s = processes[n]["series_full"]
+            for y in range(start, BASE_YEAR + 1):
+                idx[y] += base[n] / weight * (1.0 if n in constant else s[y] / s[BASE_YEAR])
+        return idx
+
+    def rates(series, start):
+        return (round(((series[BASE_YEAR] / series[start]) ** (1 / (BASE_YEAR - start)) - 1) * 100, 2),
+                round(trend_rate({y: series[y] for y in range(start, BASE_YEAR + 1)}) * 100, 2))
+
+    out = []
+    for name, proc in processes.items():
+        s = proc["series_full"]
+        cagr, trend = rates(s, first)
+        out.append({"process": name, "ippu_category": proc["category"], "activity_unit": proc["activity_unit"],
+                    "window": f"{first}-{BASE_YEAR}", "weight_2024_percent": round(base[name] / total * 100, 1),
+                    "activity_first": round(s[first], 1), f"activity_{BASE_YEAR}": round(s[BASE_YEAR], 1),
+                    "cagr_pct": cagr, "loglinear_trend_pct": trend,
+                    "in_index": "no" if name not in in_index else ("zero growth" if name == "Glass" else "yes"),
+                    "note": HISTORY_NOTES.get(name, "")})
+    for label, idx, start, weight in (
+            (f"Physical-output index {first}-{BASE_YEAR} (branches with output data; glass at zero growth)",
+             index(in_index, first, constant=("Glass",)), first, covered / total * 100),
+            (f"Previous index 2010-{BASE_YEAR} (all branches as reported)", index(list(processes), 2010), 2010, 100.0)):
+        cagr, trend = rates(idx, start)
+        out.append({"process": label, "ippu_category": "", "activity_unit": "index (2024 = 1)", "window": f"{start}-{BASE_YEAR}",
+                    "weight_2024_percent": round(weight, 1), "activity_first": round(idx[start], 4),
+                    f"activity_{BASE_YEAR}": round(idx[BASE_YEAR], 4), "cagr_pct": cagr, "loglinear_trend_pct": trend,
+                    "in_index": "", "note": "weights renormalised to the branches in the index" if start == first else "superseded"})
+    return out
+
+
+def ratio_by_uniform_rate(processes: dict, historical_rate: float, previous_rate: float) -> list[dict]:
+    """Factors versus growth in 2050 when the uniform long variant (1.5%/yr) is replaced by other rates."""
+    def growth_range(rate: float) -> tuple[float, float, float]:
+        saved = {n: p["growth"]["constant_rate_pct"] for n, p in processes.items()}
+        for p in processes.values():
+            p["growth"]["constant_rate_pct"] = str(rate)
+        values = [run(processes, "literature", "central", g)[2050] for g in PLAUSIBLE]
+        for n, p in processes.items():
+            p["growth"]["constant_rate_pct"] = saved[n]
+        return min(values), max(values), max(values) - min(values)
+    f_values = [run(processes, "literature", k, REFERENCE_GROWTH)[2050] for k in ("low", "high")]
+    f_range = max(f_values) - min(f_values)
+    lo, hi = 0.0, 10.0  # break-even rate: growth range equals factor range
+    for _ in range(50):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if growth_range(mid)[2] < f_range else (lo, mid)
+    rates = [(r, "uniform rate") for r in (1.0, 1.5, 2.0, 2.5)] + [(historical_rate, "historical rate of the physical-output index"),
+                                                                 (previous_rate, "previous historical index (superseded)"),
+                                                                 (round(lo, 2), "break-even (factors = growth)")]
+    out = []
+    for rate, label in sorted(rates):
+        g_min, g_max, g_range = growth_range(rate)
+        out.append({"uniform_rate_pct_2025_2050": rate, "label": label, "growth_min_2050": round(g_min, 1), "growth_max_2050": round(g_max, 1),
+                    "growth_range_2050": round(g_range, 1), "factor_range_2050": round(f_range, 1), "factor_to_growth_ratio": round(f_range / g_range, 2)})
+    return out
+
+
+def base_comparison() -> list[dict]:
+    """Main scenarios on the two base levels, 2030 and 2050, from the existing scenario CSVs.
+
+    The archived CRT 2025 proxy results apply the mineral-group factors to 2.A.4; for a like-for-like
+    comparison, 2.A.4 (branch "Other carbonate uses") is set to its Baseline value, i.e. f = 1.00.
+    """
+    def totals(name: str, a4_flat: bool) -> dict:
+        rows = read(name, PROCESSED)
+        a4_base = {int(r["year"]): float(r["emissions_kt_co2eq_ar5"]) for r in rows
+                   if r["scenario"] == "Baseline" and r["process"] == "Other carbonate uses"}
+        out = defaultdict(float)
+        for r in rows:
+            year = int(r["year"])
+            value = a4_base[year] if a4_flat and r["process"] == "Other carbonate uses" else float(r["emissions_kt_co2eq_ar5"])
+            out[(r["scenario"], year)] += value
+        return out
+    proxy = totals("leap_ippu_scenario_results_2024_2050.csv", a4_flat=True)
+    proxy_archived = totals("leap_ippu_scenario_results_2024_2050.csv", a4_flat=False)
+    crt26 = totals(f"leap_ippu_scenario_results_2024_2050{SUFFIX}.csv", a4_flat=False)
+    out = []
+    for scenario in ("Baseline", "Moderate mitigation", "Ambitious mitigation"):
+        for year in (2030, 2050):
+            a, b = proxy[(scenario, year)], crt26[(scenario, year)]
+            out.append({"scenario": scenario, "year": year, "crt2025_proxy_base_kt": round(a, 1), "crt2026_base_kt": round(b, 1),
+                        "difference_kt": round(b - a, 1), "difference_percent": round((b / a - 1) * 100, 1),
+                        "crt2025_proxy_archived_2a4_mineral_kt": round(proxy_archived[(scenario, year)], 1)})
+    return out
 
 
 def check_against_main(processes: dict) -> dict:
@@ -253,8 +451,8 @@ def figure_6(results: dict, main: dict) -> None:
     axes[0].set_ylabel("kt CO$_2$eq (AR5)", color=INK2, fontsize=9)
     fig.suptitle("IPPU process emissions with activity growth, CRT 2026 inventory 2024 base, Kazakhstan, 2024–2050",
                  x=0.06, ha="left", fontsize=11.5, color=INK)
-    fig.text(0.06, 0.015, "Lines: BNS 2010–2023 trend applied to 2030, activity constant afterwards. Bands: range across zero growth, the trend, "
-             "the official 2025–2029 forecast and 1.5%/yr to 2050 (stress test not shown). In (b) 2.A.4 is kept at f = 1.00.",
+    fig.text(0.06, 0.015, "Lines: BNS 2012–2023 trend applied to 2030, activity constant afterwards. Bands: range across zero growth, the trend, "
+             "the official 2025–2029 forecast and 1.5%/yr to 2050 (stress test not shown). 2.A.4 is kept at f = 1.00 in both panels.",
              fontsize=7.3, color=INK2, ha="left")
     fig.subplots_adjust(left=0.07, right=0.90, top=0.86, bottom=0.11, wspace=0.30)
     fig.savefig(FIGURES / f"figure_6_leap_ippu_growth_sensitivity_2024_2050{SUFFIX}.png", dpi=300, facecolor=SURFACE)
@@ -289,7 +487,7 @@ def figure_7(tornado: list[dict], reference: float) -> None:
                  loc="left", fontsize=11, color=INK)
     ax.legend(handles=[Patch(color=LOWER, label="lowers 2050 emissions"), Patch(color=HIGHER, label="raises 2050 emissions")],
               frameon=False, fontsize=8, loc="lower right", labelcolor=INK2)
-    fig.text(0.01, 0.01, "Reference: CRT 2026 inventory 2024 base, literature central factors, BNS trend to 2030, 2.A.4.d with f = 1.00 and s = 1.00.",
+    fig.text(0.01, 0.01, "Reference: CRT 2026 inventory 2024 base, literature central factors, BNS trend to 2030, 2.A.4 with f = 1.00, 2.A.4.d with s = 1.00.",
              fontsize=7.5, color=INK2)
     fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(FIGURES / f"figure_7_leap_ippu_tornado_2050{SUFFIX}.png", dpi=300, facecolor=SURFACE)
@@ -352,8 +550,8 @@ def main() -> None:
         "Activity growth after 2024 (plausible)": {GROWTH_LABELS[g]: dict(ref, growth=g) for g in PLAUSIBLE},
         "Stress test: half official rates to 2050": {"reference (trend)": ref, "stress test": dict(ref, growth=STRESS)},
         "f: all processes (literature low/high)": {"all low": dict(ref, key="low"), "all high": dict(ref, key="high")},
-        "2.A.4.d: mineral-group factors": {"f = 1.00": ref,
-                                           "Ambitious mineral factors": dict(ref, f_overrides={A4D: processes[A4D]["mineral"]["Ambitious mitigation"]})},
+        "2.A.4: mineral-group factors": {"f = 1.00": ref, "Ambitious mineral factors": dict(
+            ref, f_overrides={n: processes[n]["mineral"]["Ambitious mitigation"] for n in (A4AB, A4D)})},
         "2.A.4.d: emissive share s": {"s = 1.00": ref, f"s = {options['s_lower_bound']}": dict(ref, s=float(options["s_lower_bound"]))},
         "2.A.4.d: base value": {"2024": ref, "2022–2024 mean": dict(ref, a4d_base_scale=mean_scale)},
     }
@@ -383,15 +581,15 @@ def main() -> None:
         rates.append(row)
     write_csv(PROCESSED / f"leap_ippu_sensitivity_growth_rates{SUFFIX}.csv", rates)
     write_csv(PROCESSED / f"bns_index_2024_check{SUFFIX}.csv", bns_check(processes))
-    share = []
-    for key in ("Moderate mitigation", "Ambitious mitigation"):
-        f2030, f2050 = processes[A4D]["presented"][key]
-        for year, f in ((2030, f2030), (2050, f2050)):
-            total = main_scenarios["Baseline"][year] - main_scenarios[key][year]
-            a4d = processes[A4D]["base_t"] / 1000 * (1 - f)
-            share.append({"scenario": key, "year": year, "avoided_total_kt": round(total, 1), "avoided_2A4d_kt": round(a4d, 1),
-                          "share_2A4d_percent": round(a4d / total * 100, 1)})
-    write_csv(PROCESSED / f"leap_ippu_2a4d_share_of_avoided{SUFFIX}.csv", share)
+    history = historical_growth(processes)
+    write_csv(PROCESSED / f"leap_ippu_historical_activity_growth_{HISTORY_FIRST}_{BASE_YEAR}{SUFFIX}.csv", history)
+    physical = next(r for r in history if r["process"].startswith("Physical-output index"))["cagr_pct"]
+    previous = next(r for r in history if r["process"].startswith("Previous index"))["cagr_pct"]
+    write_csv(PROCESSED / f"leap_ippu_factor_growth_ratio_by_rate{SUFFIX}.csv",
+              ratio_by_uniform_rate(processes, round(physical, 1), round(previous, 1)))
+    write_csv(PROCESSED / f"leap_ippu_scenarios_two_bases_2030_2050{SUFFIX}.csv", base_comparison())
+    write_csv(PROCESSED / f"leap_ippu_2a4_mineral_variant{SUFFIX}.csv", mineral_variant(processes))
+    write_csv(PROCESSED / f"leap_ippu_presented_vs_literature_by_branch{SUFFIX}.csv", presented_vs_literature(processes))
 
     figure_6(results, main_scenarios)
     figure_7(tornado, reference)
