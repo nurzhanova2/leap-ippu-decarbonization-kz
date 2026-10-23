@@ -15,7 +15,7 @@
 | [Full manuscript, journal version](manuscript_full_en.md) | CRT 2026: Data and methods, Results, Discussion; Introduction pending |
 | [IPPU scenarios 2024–2050](leap_scenarios_2023_2050_en.md) | assumptions, results, model boundary and LEAP calculation |
 | [Scenario rationale](scenario_rationale_en.md) | evidence-informed measure portfolios, factor interpretation and claims boundary |
-| [IAMC speaker script](presentation_speaker_script_en.md) | 11–12 minute English oral script, timings and anticipated Q&A |
+| [IAMC speaker script](presentation_speaker_script_en.md) | 12–13 minute oral script on CRT 2026 data (session NATIONAL-4, 18 November 2026), timings, anticipated Q&A and backup slides |
 | [Revised abstract](abstract_draft_en.md) | conference-ready English text and Russian working translation |
 | [Remaining data collection](data_collection_remaining_en.md) | non-essential database extensions |
 | [Manual UNFCCC download](manual_unfccc_download_en.md) | archival procedure; files are already acquired |
