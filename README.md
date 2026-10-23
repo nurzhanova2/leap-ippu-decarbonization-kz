@@ -129,23 +129,23 @@ The complete source register, coverage and limitations are available in [metadat
 | Scenario | 2030, kt CO2eq | 2050, kt CO2eq |
 |---|---:|---:|
 | Baseline | 22,088 | 22,088 |
-| Moderate mitigation | 19,418 | 13,896 |
-| Ambitious mitigation | 16,072 | 7,236 |
+| Moderate mitigation | 20,006 | 15,463 |
+| Ambitious mitigation | 17,247 | 9,979 |
 
-The base is the CRT 2026 inventory 2024 base: 22,088 kt CO2eq, 85.6% of IPPU emissions in 2024. The values exclude F-gases, aluminium PFCs, several minor IPPU sources and industrial-combustion emissions. The literature-based factors, the activity-growth variants and the sensitivity analysis are reported in the [manuscript](docs/manuscript_full_en.md) and the [scenario protocol](docs/leap_scenarios_2023_2050_en.md#journal-version-crt-2026-inventory-2024-base).
+The base is the CRT 2026 inventory 2024 base: 22,088 kt CO2eq, 85.6% of IPPU emissions in 2024. The values exclude F-gases, aluminium PFCs, several minor IPPU sources and industrial-combustion emissions. Category 2.A.4 is kept at f = 1.00 (no identified lever); with the mineral-group factors for 2.A.4, a sensitivity variant, the 2050 values would be 13,896 and 7,236 kt CO2eq. The literature-based factors, the activity-growth variants and the sensitivity analysis are reported in the [manuscript](docs/manuscript_full_en.md) and the [scenario protocol](docs/leap_scenarios_2023_2050_en.md#journal-version-crt-2026-inventory-2024-base).
 
 ## Main findings (journal version)
 
 1. **Trend.** According to CRT 2026, IPPU emissions fell from 18,018 kt CO2eq in 1990 to 7,705 kt CO2eq in 1996 and rose to 25,790 kt CO2eq in 2024, 43.1% above 1990. The share of mineral industry rose to 35.8% and that of F-gases to 12.0%.
-2. **Three reporting cycles.** Compared in CO2 for the same categories (2.A–2.C), CRT 2025 differs from CRF 2023 by +0.06% in 2020 and −1.94% in 2021. CRT 2026 is lower than CRT 2025 in every year, by 20.8% in 1990, mainly because of sinter; growth from 1996 to 2023 is 210.0% instead of 118.4%. Historical series and model bases are comparable only within one submission.
-3. **Comparability.** In 2021, clinker, lime, crude steel and ferroalloys agree exactly between BNS and the inventory; the differences for pig iron and zinc reflect plant- and stream-level boundaries.
-4. **Scenarios.** From 22,088 kt CO2eq, Moderate reaches 19,418 and 13,896 kt CO2eq and Ambitious 16,072 and 7,236 kt CO2eq in 2030 and 2050. Literature-based factors support the 2050 Moderate level (14,009 kt CO2eq) but imply slower reductions before 2030.
-5. **Category 2.A.4.d.** About one fifth of the avoided emissions (18.0–21.4%) comes from the use of limestone and dolomite, a residual inventory estimate without an identified end use.
-6. **Factors versus growth.** Under plausible activity growth, the remaining-emissions factors matter about 2.5–3 times more than growth in 2050; only growth of physical output of about 3% per year for 26 years reverses this. In 2030, growth matters more.
+2. **Three reporting cycles.** Compared in CO2 for the same categories (2.A–2.C), CRT 2025 differs from CRF 2023 by less than 0.3% in 27 of the 32 years of 1990–2021; the largest difference is −3.72% in 2015. CRT 2026 is lower than CRT 2025 in every year, by 20.8% in 1990, mainly because of sinter; growth from 1996 to 2023 is 210.0% instead of 118.4%. Historical series and model bases are comparable only within one submission.
+3. **Comparability.** In 2021, clinker, lime, crude steel and ferroalloys agree exactly between BNS and the inventory, because the inventory uses BNS data: the agreement shows provenance and matching boundaries, not independent verification. The zinc difference compares national output with one stream, and the 11.8% pig-iron difference is not an established inconsistency.
+4. **Scenarios.** From 22,088 kt CO2eq, Moderate reaches 20,006 and 15,463 kt CO2eq and Ambitious 17,247 and 9,979 kt CO2eq in 2030 and 2050. Literature-based central factors imply slower reductions before 2030 and a lower 2050 level (14,009 kt CO2eq), mainly through deeper reductions in iron and steel; the two factor sets differ by branch.
+5. **Category 2.A.4.d.** The use of limestone and dolomite, a residual inventory estimate without an identified end use, is kept without mitigation in the main scenarios; with the mineral-group factors, 2.A.4 would supply about one fifth of the avoided emissions (18.5–22.0%).
+6. **Factors versus growth.** If activity grows by no more than about 1.5% per year, the remaining-emissions factors matter about 2.2–2.7 times more than growth in 2050; at the 2012–2024 growth of the physical-output index (2.2% per year) they matter 1.4 times more, and at about 2.8% per year the two have equal effects. The change from the CRT 2025 proxy base to the CRT 2026 base lowers the scenario values by 6.5–8.6%. In 2030, growth matters more.
 
 ## Conference talk (IAMC 2026)
 
-Accepted abstract: *LEAP-Based modeling of Decarbonization pathways in the IPPU sector of Kazakhstan*, session NATIONAL-4, 18 November 2026. The talk uses the CRT 2026 data with the methodology of the abstract; the abstract numbers (CRT 2025) are kept below for traceability.
+Accepted abstract: *LEAP-Based modeling of Decarbonization pathways in the IPPU sector of Kazakhstan*, session NATIONAL-4, 18 November 2026. The talk uses the CRT 2026 data with the methodology of the abstract, except that category 2.A.4 is kept without mitigation, as in the journal version; the abstract numbers (CRT 2025) are kept below for traceability.
 
 Materials: [abstract](docs/abstract_draft_en.md) · [speaker script, Q&A and backup slides](docs/presentation_speaker_script_en.md) · [Google Slides presentation](https://docs.google.com/presentation/d/1MO3Ly5cWBq1vKcamaa5fa2bCgeq9VQpp85bNB47nBWk/edit?usp=sharing) · [full manuscript](docs/manuscript_full_en.md).
 
