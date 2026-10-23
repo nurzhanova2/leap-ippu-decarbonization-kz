@@ -6,6 +6,10 @@
 
 **Language:** [Русский](README_ru.md) · [English](README.md)
 
+Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
+¹ Astana IT University, Astana, Kazakhstan  
+² Harvard University, Cambridge, USA
+
 [![Status — journal manuscript drafted](https://img.shields.io/badge/status-journal%20manuscript%20drafted-2e7d32)](docs/manuscript_full_en.md)
 [![Coverage — Kazakhstan, 1990–2024](https://img.shields.io/badge/coverage-Kazakhstan%2C%201990–2024-1565c0)](docs/manuscript_full_en.md)
 [![Sector — IPCC 2 IPPU](https://img.shields.io/badge/sector-IPCC%202%20IPPU-6a1b9a)](data/metadata/bns_ippu_category_crosswalk.csv)
@@ -14,7 +18,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Journal version.** The analysis uses Kazakhstan's 2026 inventory submission (CRT 2026, 1990–2024) and a LEAP model with a 2024 base of 22,088 kt CO2eq (85.6% of IPPU emissions in 2024). The full manuscript draft is available in English and Russian: [manuscript_full_en.md](docs/manuscript_full_en.md) · [manuscript_full_ru.md](docs/manuscript_full_ru.md). The conference version on CRT 2025 is kept unchanged as an archive (see [below](#archived-conference-version-crt-2025)). Results are reported only for the explicitly defined process-emissions boundary.
+> **Journal version.** The analysis uses Kazakhstan's 2026 inventory submission (CRT 2026, 1990–2024), compares it with the CRF 2023 and CRT 2025 reporting cycles, and builds a LEAP model with a 2024 base of 22,088 kt CO2eq (85.6% of IPPU emissions in 2024). The full manuscript draft is available in English and Russian: [manuscript_full_en.md](docs/manuscript_full_en.md) · [manuscript_full_ru.md](docs/manuscript_full_ru.md). The conference version on CRT 2025 is kept unchanged as an archive (see [below](#archived-conference-version-crt-2025)). Results are reported only for the explicitly defined process-emissions boundary.
 
 ## Why this project
 
@@ -24,6 +28,8 @@ Emissions from *Industrial Processes and Product Use* (IPPU) are a material, but
 collect sources → extract series → verify definitions → compare data → set 2024 base year → test exploratory pathways
 ```
 
+Global integrated assessment models (IAMs) represent industrial process emissions coarsely, by aggregate sectors rather than by the process-level activity data reported in national inventories. Following the accepted IAMC 2026 abstract, the project assesses the reliability and comparability of these activity data — against national statistics and across three reporting cycles — as a basis for process-level LEAP modelling. The answer lies in matching the product and the boundary.
+
 The project separates verified historical evidence from scenario assumptions. It reports a transparent selected process-emissions boundary, not a forecast for the entire national IPPU sector.
 
 ## What is ready (journal version)
@@ -31,14 +37,15 @@ The project separates verified historical evidence from scenario assumptions. It
 | Component | Coverage | Status |
 |---|---|---|
 | Historical IPPU emissions | CRT 2026, 1990–2024 | complete |
-| Recalculations between submissions | CRT 2025 and CRT 2026, 1990–2023 | complete |
+| Three reporting cycles | CRF 2023 (AR4) → CRT 2025 → CRT 2026 (AR5), 1990–2021; CRT 2025 → CRT 2026 also for 2022–2023 | complete |
 | Activity-data comparability | clinker, lime, iron and steel, ferroalloys, aluminium, zinc | complete |
 | LEAP scenarios, 2024–2050 | Baseline, Moderate, Ambitious on the CRT 2026 inventory 2024 base | computed with LEAP Interp() expressions |
 | LEAP import workbook | CRT 2026 Current Accounts and scenario expressions | expressions, units and AR5 totals verified |
 | Literature-based factors | low, central and high factors by process | complete |
 | Activity growth and sensitivity | five growth variants, one-at-a-time analysis | complete |
-| References | 46 entries with DOI where available | checked against Crossref and source PDFs |
-| Full manuscript | abstract, sections 1–5, 11 tables, 7 figures | draft, English and Russian |
+| References | 49 entries with DOI where available | checked against Crossref, source PDFs or verified abstracts |
+| Full manuscript | authors, abstract, sections 1–5, 12 tables, 7 figures | draft, English and Russian |
+| Number check | manuscript and speaker script against CSV, RU/EN parity, tables, figures and references | `scripts/check_manuscript_numbers.py` |
 | Research design | research questions, scope and contribution for CRT 2026 | updated |
 
 ## Core methodological rule
@@ -74,17 +81,20 @@ Raw files are kept in `data/raw/`; derived CSV files are kept in `data/processed
 - **Requirements.** Python 3.11 with `openpyxl` and `matplotlib`; `pypdf` and `PyMuPDF` are needed only for the PDF utilities.
 
 ```bash
+python scripts/extract_ippu_emissions.py                      # CRF 2023 and CRT 2025 (archived file)
 python scripts/extract_ippu_emissions.py --inventory crt2026
 python scripts/extract_ippu_activity_data.py --inventory crt2026
 python scripts/extract_crt_subcategory_emissions.py --inventory crt2025
 python scripts/extract_crt_subcategory_emissions.py --inventory crt2026
 python scripts/extract_crt_2a4_subcategories.py --inventory crt2026
 python scripts/compare_unfccc_versions.py --pair crt2025_crt2026
+python scripts/compare_unfccc_versions.py --pair three_submissions
 python scripts/analyze_ippu_timeseries.py --inventory crt2026
 python scripts/build_leap_parameters.py --inventory crt2026
 python scripts/fill_leap_import_template.py outputs/leap_ippu_import/Kazakhstan_IPPU_LEAP_final_import.xlsx outputs/leap_ippu_import/Kazakhstan_IPPU_LEAP_import_crt2026.xlsx --parameters data/metadata/leap_scenario_parameters_crt2026.csv
 python scripts/analyze_leap_scenarios.py --inventory crt2026
 python scripts/analyze_leap_sensitivity.py
+python scripts/check_manuscript_numbers.py
 ```
 
 The outputs carry the suffix `_crt2026`. Without `--inventory`, the scripts reproduce the archived conference version.
@@ -109,7 +119,7 @@ The outputs carry the suffix `_crt2026`. Without `--inventory`, the scripts repr
 
 - UNFCCC: Kazakhstan CRT 2026 and NID 2026 (journal version); CRT 2025, CRF 2023, NID 2025 and NIR 2023 (comparison and archive);
 - Bureau of National Statistics of the Republic of Kazakhstan (BNS);
-- IPCC 2006 Guidelines and 2019 Refinement, Volume 3 (IPPU); IPCC AR5 GWP100;
+- IPCC 2006 Guidelines and 2019 Refinement, Volume 3 (IPPU); IPCC AR5 GWP100 (CRT) and AR4 GWP100 (CRF 2023);
 - published pathways for the scenario factors (IEA, IPCC AR6, EU BREF, industry roadmaps, Kazakhstan studies), listed in [references.bib](docs/references.bib).
 
 The complete source register, coverage and limitations are available in [metadata](data/metadata/README_en.md).
@@ -127,15 +137,21 @@ The base is the CRT 2026 inventory 2024 base: 22,088 kt CO2eq, 85.6% of IPPU emi
 ## Main findings (journal version)
 
 1. **Trend.** According to CRT 2026, IPPU emissions fell from 18,018 kt CO2eq in 1990 to 7,705 kt CO2eq in 1996 and rose to 25,790 kt CO2eq in 2024, 43.1% above 1990. The share of mineral industry rose to 35.8% and that of F-gases to 12.0%.
-2. **Recalculations.** CRT 2026 is lower than CRT 2025 in every year, by 20.8% in 1990, mainly because of sinter; growth from 1996 to 2023 is 210.0% instead of 118.4%. Historical series and model bases are comparable only within one submission.
+2. **Three reporting cycles.** Compared in CO2 for the same categories (2.A–2.C), CRT 2025 differs from CRF 2023 by +0.06% in 2020 and −1.94% in 2021. CRT 2026 is lower than CRT 2025 in every year, by 20.8% in 1990, mainly because of sinter; growth from 1996 to 2023 is 210.0% instead of 118.4%. Historical series and model bases are comparable only within one submission.
 3. **Comparability.** In 2021, clinker, lime, crude steel and ferroalloys agree exactly between BNS and the inventory; the differences for pig iron and zinc reflect plant- and stream-level boundaries.
 4. **Scenarios.** From 22,088 kt CO2eq, Moderate reaches 19,418 and 13,896 kt CO2eq and Ambitious 16,072 and 7,236 kt CO2eq in 2030 and 2050. Literature-based factors support the 2050 Moderate level (14,009 kt CO2eq) but imply slower reductions before 2030.
 5. **Category 2.A.4.d.** About one fifth of the avoided emissions (18.0–21.4%) comes from the use of limestone and dolomite, a residual inventory estimate without an identified end use.
 6. **Factors versus growth.** Under plausible activity growth, the remaining-emissions factors matter about 2.5–3 times more than growth in 2050; only growth of physical output of about 3% per year for 26 years reverses this. In 2030, growth matters more.
 
+## Conference talk (IAMC 2026)
+
+Accepted abstract: *LEAP-Based modeling of Decarbonization pathways in the IPPU sector of Kazakhstan*, session NATIONAL-4, 18 November 2026. The talk uses the CRT 2026 data with the methodology of the abstract; the abstract numbers (CRT 2025) are kept below for traceability.
+
+Materials: [abstract](docs/abstract_draft_en.md) · [speaker script, Q&A and backup slides](docs/presentation_speaker_script_en.md) · [Google Slides presentation](https://docs.google.com/presentation/d/1MO3Ly5cWBq1vKcamaa5fa2bCgeq9VQpp85bNB47nBWk/edit?usp=sharing) · [full manuscript](docs/manuscript_full_en.md).
+
 ## Archived conference version (CRT 2025)
 
-The conference version used CRT 2025 (1990–2023) and the CRT 2025 values for 2023 as a proxy for 2024. Its CSV files, Figures 1–5 and texts are kept unchanged.
+The abstract and the first conference materials used CRT 2025 (1990–2023) and the CRT 2025 values for 2023 as a proxy for 2024. Their CSV files, Figures 1–5 and texts are kept unchanged.
 
 | Scenario | 2030, kt CO2eq | 2050, kt CO2eq |
 |---|---:|---:|
@@ -143,13 +159,13 @@ The conference version used CRT 2025 (1990–2023) and the CRT 2025 values for 2
 | Moderate mitigation | 20,715 | 14,827 |
 | Ambitious mitigation | 17,157 | 7,736 |
 
-Materials: [conference Results and Discussion draft](docs/manuscript_historical_results_discussion_en.md) · [scenario protocol, conference sections](docs/leap_scenarios_2023_2050_en.md) · [conference abstract](docs/abstract_draft_en.md) · [IAMC speaker script and Q&A](docs/presentation_speaker_script_en.md) · [Google Slides presentation](https://docs.google.com/presentation/d/1MO3Ly5cWBq1vKcamaa5fa2bCgeq9VQpp85bNB47nBWk/edit?usp=sharing) · [article analysis](docs/article_analysis_en.md) · [preliminary results](docs/preliminary_results_en.md).
+Materials: [conference Results and Discussion draft](docs/manuscript_historical_results_discussion_en.md) · [scenario protocol, conference sections](docs/leap_scenarios_2023_2050_en.md) · [conference abstract](docs/abstract_draft_en.md) · [article analysis](docs/article_analysis_en.md) · [preliminary results](docs/preliminary_results_en.md).
 
 ## Remaining work before submission
 
-1. Add the title page: authors, affiliations, corresponding author, funding, author contributions (CRediT) and conflicts of interest.
+1. Complete the title page: corresponding author, funding, author contributions (CRediT) and conflicts of interest (authors and affiliations are added).
 2. Choose the target journal and adapt the manuscript to it: reference style (currently APA 7), length, figure formats and highlights.
-3. Complete the co-author review of the manuscript.
+3. Complete the co-author review of the manuscript, including the comparison with Khamzina et al. (2026) in Sections 1 and 4.3.
 4. Prepare the repository for the Data availability statement: add `requirements.txt`, update the statuses in the source registry and the BNS–IPPU crosswalk.
 5. Clarify the activity data of category 2.A.4.d and its possible overlap with lime production with the inventory compilers.
 6. Optionally, import the CRT 2026 workbook into desktop LEAP and compare the results with the reproduced values.
