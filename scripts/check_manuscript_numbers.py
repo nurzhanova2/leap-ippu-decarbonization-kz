@@ -8,7 +8,7 @@ Checks:
    is built from (SECTIONS and GROUPS), in a value derived from them (DERIVED),
    or in a documented list of values from other sources (EXTERNAL, with page);
    integers up to 20 are treated as counts. Unmatched numbers are reported.
-2. Rows of Tables 1, 3, 4, 5, 7 and 8: all numbers of a row must match one
+2. Rows of Tables 1, 3, 4, 5, 8, 9, 10 and 13: all numbers of a row must match one
    CSV record together (row-level check).
 3. Key claims: values computed from the CSV files, rounded as in the text, must
    appear in both language versions (KEY CLAIMS).
@@ -114,14 +114,19 @@ GROUPS = {
                    ("bns_vs_crt_2025_activity_comparison_2021.csv", (1, 1e-6)),
                    ("bns_activity_index_2024.csv", (1,)),
                    ("bns_index_2024_check_crt2026.csv", (1,))],
-    "scenarios": [("leap_ippu_2a4d_share_of_avoided_crt2026.csv", (1,))],
+    "scenarios": [("leap_ippu_2a4_mineral_variant_crt2026.csv", (1,)),
+                  ("leap_ippu_presented_vs_literature_by_branch_crt2026.csv", (1,)),
+                  ("leap_ippu_scenarios_two_bases_2030_2050_crt2026.csv", (1,))],
     "literature": [("leap_sensitivity_factors.csv", (1,)),
                    ("scenario_levers_literature.csv", (1,))],
     "sensitivity": [("leap_ippu_sensitivity_summary_2030_2050_crt2026.csv", (1,)),
                     ("leap_ippu_sensitivity_decomposition_crt2026.csv", (1,)),
                     ("leap_ippu_sensitivity_tornado_2050_crt2026.csv", (1,)),
                     ("leap_ippu_sensitivity_growth_rates_crt2026.csv", (1,)),
-                    ("leap_growth_variants.csv", (1,))],
+                    ("leap_growth_variants.csv", (1,)),
+                    ("leap_ippu_historical_activity_growth_2012_2024_crt2026.csv", (1,)),
+                    ("unfccc_ippu_activity_data_1990_2024_crt2026.csv", (1,)),
+                    ("leap_ippu_factor_growth_ratio_by_rate_crt2026.csv", (1,))],
 }
 SUMMARY = ["historical", "cycles", "boundary", "carbonates", "statistics", "scenarios", "literature", "sensitivity"]
 # Manuscript section (number before the first dot of the heading, or "abstract") -> CSV groups.
@@ -134,7 +139,7 @@ SECTIONS = {
     "2.4": ["boundary", "cycles"],
     "2.5": ["boundary"],
     "2.6": ["boundary"],
-    "2.7": ["carbonates", "boundary"],
+    "2.7": ["carbonates", "boundary", "scenarios"],
     "2.8": ["literature", "boundary"],
     "2.9": ["sensitivity", "boundary"],
     "3.1": ["historical"],
@@ -142,7 +147,7 @@ SECTIONS = {
     "3.3": ["historical", "cycles", "recalculations"],
     "3.4": ["statistics"],
     "3.5": ["scenarios", "boundary"],
-    "3.6": ["sensitivity", "literature"],
+    "3.6": ["sensitivity", "literature", "scenarios"],
     "default": SUMMARY,
 }
 
@@ -238,7 +243,7 @@ def derived_values():
     add("2.A.4 cumulative change 2021", (a4["crt_2026"] / a4["crf_2023"] - 1) * 100)
     add("HFC-134a GWP change", (1300 / 1430 - 1) * 100)
     add("count of years below 0.3%", sum(abs(float(r["difference_percent_of_crf_2023"])) < 0.3 for r in three if r["metric"] == "co2_2A_2B_2C"))
-    # Subcategory recalculations CRT 2025 -> CRT 2026 (Table 8).
+    # Subcategory recalculations CRT 2025 -> CRT 2026 (Table 10).
     def subcats(name):
         return {(r["inventory_year"], r["category_code"]): to_float(r["total_kt_co2eq_ar5"])
                 for r in read_csv(PROCESSED / name) if to_float(r["total_kt_co2eq_ar5"]) is not None}
@@ -273,6 +278,10 @@ def derived_values():
     params = {p["process"]: float(p["base_t"]) / 1000 for p in read_csv(METADATA / "leap_scenario_parameters_crt2026.csv")}
     largest = sum(params[k] for k in ("Pig iron", "Cement clinker", "Other carbonate uses", "Ferroalloys (CO2)"))
     add("four largest branches %", largest / base26 * 100)
+    # 2.A.4.a+b as a share of the base (Section 2.7).
+    a4ab = sum(float(r["co2_kt"]) for r in read_csv(PROCESSED / "crt_2a4_subcategories_1990_2024_crt2026.csv")
+               if r["inventory_year"] == "2024" and r["row_level"] == "subcategory" and r["category_code"] in ("2.A.4.a", "2.A.4.b"))
+    add("2.A.4.a+b share of base %", a4ab / base26 * 100)
     # Portland cement and zinc differences, % of BNS.
     for r in read_csv(PROCESSED / "bns_vs_crt_2025_activity_comparison_2021.csv"):
         add(f"bns diff {r['bns_product']}", float(r["difference_percent_of_bns"]))
@@ -314,7 +323,7 @@ def strip_non_data(text):
     patterns = [
         r"\b\d+\.[A-H](?:\.\d+)*(?:\.[a-e](?:\+[a-e])?)?\b(?:\([^)]*\))?",   # IPCC codes 2.A.4.d
         r"\b2\(I\)(?:s\d)?(?:\.A–H|\.A-H)?",                                  # CRT table names
-        r"\b(?:Table|Tables|Figure|Figures|Section|Sections|Slide|Slides|Слайд|Слайды|табл\.|Таблица|Таблицы|рис\.|Рисунок|Рисунки|разд\.|раздел[а-я]*|слайд[а-я]*)\s*\d+(?:\.\d+)*(?:\s*(?:–|-|and|и|,)\s*\d+(?:\.\d+)*)*",
+        r"\b(?:Table|Tables|Figure|Figures|Section|Sections|Slide|Slides|Слайд|Слайды|табл\.|Табл\.|Таблица|Таблицы|рис\.|Рисунок|Рисунки|разд\.|раздел[а-я]*|слайд[а-я]*)\s*\d+(?:\.\d+)*(?:\s*(?:–|-|and|и|,)\s*\d+(?:\.\d+)*)*",
         r"\b(?:pp?|с|p)\.\s*\d+(?:\s*[–-]\s*\d+)?(?:\s*[,;]\s*(?:pp?\.\s*)?\d+(?:\s*[–-]\s*\d+)?)*",  # pages
         r"\bVol\.\s*\d+|\bтом\s*\d+",
         r"\b[A-Za-zА-Яа-я]+-?\d+[A-Za-z]*\b",                                 # CO2, AR5, L01, HFC-134a
@@ -352,21 +361,26 @@ def sections(text):
     return out
 
 
+THOUSANDS = "\x01"  # placeholder for a thousands separator removed from the text
+
+
 def extract_numbers(text, language):
     text = strip_non_data(body_text(text))
     if language == "ru":
-        text = re.sub(r"(?<=\d)[  ](?=\d{3}\b)", "", text)
+        text = re.sub(r"(?<=\d)[  ](?=\d{3}\b)", THOUSANDS, text)
         text = re.sub(r"(?<=\d),(?=\d)", ".", text)
     else:
-        text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)
+        text = re.sub(r"(?<=\d),(?=\d{3}\b)", THOUSANDS, text)
     numbers = []
-    for match in re.finditer(r"(?<![\w.])[−+-]?\d+(?:\.\d+)?", text):
-        token = match.group(0).replace("−", "-").lstrip("+")
+    for match in re.finditer(rf"(?<![\w.])[−+-]?\d+(?:{THOUSANDS}\d{{3}})*(?:\.\d+)?", text):
+        separated = THOUSANDS in match.group(0)
+        raw = match.group(0).replace(THOUSANDS, "")
+        token = raw.replace("−", "-").lstrip("+")
         value = float(token)
         decimals = len(token.split(".")[1]) if "." in token else 0
-        if decimals == 0 and 1960 <= abs(value) <= 2100:
-            continue                      # years
-        numbers.append((abs(value), decimals, match.group(0)))
+        if decimals == 0 and 1960 <= abs(value) <= 2100 and not separated:
+            continue                      # years (a number written with a thousands separator is not a year)
+        numbers.append((abs(value), decimals, raw))
     return numbers
 
 
@@ -383,7 +397,7 @@ def build_index(values):
 
 def matches(value, decimals, index):
     tolerance = 0.5 * 10 ** (-decimals) + 1e-9
-    for key in (math.floor(value), math.ceil(value), round(value)):
+    for key in range(math.floor(value) - 1, math.ceil(value) + 2):  # index keys use round(), which rounds half to even
         for candidate in index.get(key, ()):
             if abs(candidate - value) <= tolerance:
                 return True
@@ -416,10 +430,8 @@ def expected_rows():
     excluded = [total("2.F"), total("2.D"), total("2.C.5"), float(em[("2024", "2.C.1")]["ch4_kt"]) * GWP["CH4"],
                 float(em[("2024", "2.C.3")]["pfc_kt_co2eq"]), total("2.G")]
     t1 = [(v, v / base * 100) for v in branch] + [(base, 100.0)] + [(v,) for v in excluded] + [(total("2") - base,)]
-    groups = {}
-    for p in gwp_rows:
-        groups.setdefault(p["group"], tuple(float(p[k]) for k in ("moderate_f2030", "moderate_f2050", "ambitious_f2030", "ambitious_f2050")))
-    t3 = list(groups.values())
+    t3 = sorted({tuple(float(p[k]) for k in ("moderate_f2030", "moderate_f2050", "ambitious_f2030", "ambitious_f2050"))
+                 for p in gwp_rows})
     a4 = [r for r in read_csv(PROCESSED / "crt_2a4_subcategories_1990_2024_crt2026.csv") if r["inventory_year"] == "2024"]
     cat = [float(r["co2_kt"]) for r in a4 if r["row_level"] == "category"][0]
     t4 = [(float(r["activity_kt"]), float(r["implied_co2_ef_t_per_t"]), float(r["co2_kt"]), float(r["co2_kt"]) / cat * 100)
@@ -449,7 +461,15 @@ def expected_rows():
                s25[("1990", code)], s26[("1990", code)]]
         diff90 = s26[("1990", code)] - s25[("1990", code)]
         t8.append(tuple(row + ([diff90] if abs(diff90) >= 0.05 else [])))
-    return {1: ((3, 4), t1), 3: ((1, 2), t3), 4: ((1, 2, 3, 4), t4), 5: ((1, 2), t5), 7: ((1, 2, 3, 4, 5, 6, 7), t7), 8: ((1, 2), t8)}
+    hist = read_csv(PROCESSED / "leap_ippu_historical_activity_growth_2012_2024_crt2026.csv")
+    t8h = [tuple(float(r[k]) for k in ("weight_2024_percent", "activity_first", "activity_2024",
+                                       "cagr_pct", "loglinear_trend_pct")) for r in hist]
+    bases = {(r["scenario"], r["year"]): r for r in read_csv(PROCESSED / "leap_ippu_scenarios_two_bases_2030_2050_crt2026.csv")}
+    t13 = [tuple(float(bases[(sc, y)][k]) for y in ("2030", "2050")
+                 for k in ("crt2025_proxy_base_kt", "crt2026_base_kt", "difference_kt", "difference_percent"))
+           for sc in ("Baseline", "Moderate mitigation", "Ambitious mitigation")]
+    return {1: ((3, 4), t1), 3: ((1, 2), t3), 4: ((1, 2, 3, 4), t4), 5: ((1, 2), t5), 8: ((1, 2, 3, 4, 5), t8h),
+            9: ((1, 2, 3, 4, 5, 6, 7), t7), 10: ((1, 2), t8), 13: ((1, 2, 3, 4, 5, 6), t13)}
 
 
 def table_rows(text, number):
@@ -510,15 +530,28 @@ def key_claims():
     B, M, A = "Baseline", "Moderate mitigation", "Ambitious mitigation"
     avoided = lambda sc, y: total[(B, y)] - total[(sc, y)]
     metal = lambda sc, y: group[(B, y, "Metal industry")] - group[(sc, y, "Metal industry")]
+    # Main scenarios (2.A.4 at f = 1.00) in both documents; the variant with the mineral-group
+    # factors for 2.A.4 is quoted in the Q&A of the speaker script and in Sections 3.5 and 5.
+    variant = {(r["scenario"], r["growth_variant"], r["year"]): r
+               for r in read_csv(PROCESSED / "leap_ippu_2a4_mineral_variant_crt2026.csv")}
+    v = lambda sc, y, k, g="zero": float(variant[(sc, g, y)][k])
+    scenarios = {
+        "manuscript": [("Moderate 2030", total[(M, "2030")], 0), ("Moderate 2050", total[(M, "2050")], 0),
+                       ("Ambitious 2030", total[(A, "2030")], 0), ("Ambitious 2050", total[(A, "2050")], 0)],
+    }
+    scenarios["speaker script"] = scenarios["manuscript"] + [
+        (f"Q&A: {name} 2050 with mineral-group factors for 2.A.4", v(sc, "2050", "total_2a4_mineral_kt"), 0)
+        for name, sc in (("Moderate", M), ("Ambitious", A))]
+    scenarios["manuscript"] += [(f"{name} 2050 with mineral-group factors for 2.A.4", v(sc, "2050", "total_2a4_mineral_kt"), 0)
+                                for name, sc in (("Moderate", M), ("Ambitious", A))]
     common = [
         ("IPPU 1990", hist["1990"], 0), ("IPPU 1996", hist["1996"], 0), ("IPPU 2024", hist["2024"], 0),
-        ("base 2024", total[(B, "2024")], 0), ("Moderate 2030", total[(M, "2030")], 0), ("Moderate 2050", total[(M, "2050")], 0),
-        ("Ambitious 2030", total[(A, "2030")], 0), ("Ambitious 2050", total[(A, "2050")], 0),
+        ("base 2024", total[(B, "2024")], 0),
         ("recalculation 1990 %", recalc["1990"], 1),
         ("CO2 2.A-2.C CRT 2025 vs CRF 2023, 2021 %", t("2021", "co2_2A_2B_2C", "difference_percent_of_crf_2023"), 2),
         ("CO2 2.A-2.C CRT 2025 vs CRF 2023, 2020 %", t("2020", "co2_2A_2B_2C", "difference_percent_of_crf_2023"), 2),
     ]
-    speech = common + [
+    speech = common + scenarios["speaker script"] + [
         ("decline 1990-1996 %", (1 - hist["1996"] / hist["1990"]) * 100, 0), ("2024 above 1990 %", (hist["2024"] / hist["1990"] - 1) * 100, 0),
         ("metal 2024", float(shares[("2024", "2.C")]["emissions_kt_co2eq_ar5"]), 0), ("metal share 2024", float(shares[("2024", "2.C")]["share_of_total_ippu_percent"]), 1),
         ("mineral 2024", float(shares[("2024", "2.A")]["emissions_kt_co2eq_ar5"]), 0), ("mineral share 2024", float(shares[("2024", "2.A")]["share_of_total_ippu_percent"]), 1),
@@ -549,17 +582,34 @@ def key_claims():
         ("backup: clinker swing", float(tornado["f: cement clinker"]["swing"]), 0),
         ("backup: iron and steel swing", float(tornado["f: iron and steel (4 branches)"]["swing"]), 0),
     ]
-    manuscript = common + [
+    manuscript = common + scenarios["manuscript"] + [
+        ("Moderate avoided 2030", avoided(M, "2030"), 0), ("Moderate avoided 2050", avoided(M, "2050"), 0),
+        ("Ambitious avoided 2030", avoided(A, "2030"), 0), ("Ambitious avoided 2050", avoided(A, "2050"), 0),
         ("CO2 2.A-2.C 2020 kt", t("2020", "co2_2A_2B_2C", "difference_crt_2025_minus_crf_2023"), 1),
         ("CO2 2.A-2.C 2021 kt", t("2021", "co2_2A_2B_2C", "difference_crt_2025_minus_crf_2023"), 1),
         ("total CO2 2020 %", t("2020", "total_co2", "difference_percent_of_crf_2023"), 2),
         ("total CO2 2021 %", t("2021", "total_co2", "difference_percent_of_crf_2023"), 2),
         ("2.A.4 change 2021 kt", t("2021", "co2_2A4", "difference_crt_2025_minus_crf_2023"), 1),
+        ("largest CO2 2.A-2.C difference CRT 2025 vs CRF 2023 %", max((abs(float(r["difference_percent_of_crf_2023"])) for (y, m), r in three.items()
+                                                                     if m == "co2_2A_2B_2C"), default=0), 2),
         ("2.A.4 2021 CRF", t("2021", "co2_2A4", "crf_2023"), 1), ("2.A.4 2021 CRT 2025", t("2021", "co2_2A4", "crt_2025"), 1),
         ("2.A.4 2021 CRT 2026", t("2021", "co2_2A4", "crt_2026"), 1),
         ("HFC 2020 %", t("2020", "hfc_co2eq_as_reported", "difference_percent_of_crf_2023"), 1),
         ("HFC 2021 %", t("2021", "hfc_co2eq_as_reported", "difference_percent_of_crf_2023"), 1),
         ("IPPU 2024 (1 decimal)", hist["2024"], 1),
+    ]
+    growth = {r["process"].split(" (")[0]: r for r in read_csv(PROCESSED / "leap_ippu_historical_activity_growth_2012_2024_crt2026.csv")}
+    ratio = {r["label"].split()[0]: r for r in read_csv(PROCESSED / "leap_ippu_factor_growth_ratio_by_rate_crt2026.csv")}
+    bases = [abs(float(r["difference_percent"])) for r in read_csv(PROCESSED / "leap_ippu_scenarios_two_bases_2030_2050_crt2026.csv")
+             if r["scenario"] != "Baseline"]
+    manuscript += [
+        ("physical-output index growth 2012-2024 %", float(growth["Physical-output index 2012-2024"]["cagr_pct"]), 1),
+        ("physical-output index trend 2012-2024 %", float(growth["Physical-output index 2012-2024"]["loglinear_trend_pct"]), 1),
+        ("clinker growth 2012-2024 %", float(growth["Cement clinker"]["cagr_pct"]), 1),
+        ("factor/growth ratio at the historical rate", float(ratio["historical"]["factor_to_growth_ratio"]), 1),
+        ("break-even uniform growth rate %", float(ratio["break-even"]["uniform_rate_pct_2025_2050"]), 1),
+        ("two bases: smallest change of the mitigation scenarios %", min(bases), 1),
+        ("two bases: largest change of the mitigation scenarios %", max(bases), 1),
     ]
     return {"speaker script": speech, "manuscript": manuscript}
 
@@ -583,7 +633,7 @@ def check_tables_figures(text, language):
     problems = []
     body = re.split(r"\n## (?:References|Список литературы)\n", text)[0]
     for kind, caption_re, ref_re in (
-        ("table", r"^\*\*(?:Table|Таблица) (\d+)\.", r"(?:Table|табл\.|Таблица)\s+(\d+)(?![.\d(])|(?:Table|табл\.|Таблица)\s+(\d+)\.(?!\d)"),
+        ("table", r"^\*\*(?:Table|Таблица) (\d+)\.", r"(?:Table|табл\.|Табл\.|Таблица)\s+(\d+)(?![.\d(])|(?:Table|табл\.|Табл\.|Таблица)\s+(\d+)\.(?!\d)"),
         ("figure", r"^\*(?:Figure|Рисунок) (\d+)\.", r"(?:Figure|рис\.|Рисунок)\s+(\d+)(?![\d])"),
     ):
         captions = [int(n) for n in re.findall(caption_re, body, re.M)]
@@ -735,7 +785,7 @@ def main():
                 text = path.read_text(encoding="utf-8")
                 rows_checked, table_problems = check_tables(text, language)
                 problems = table_problems + check_tables_figures(text, language) + check_references(text)
-                print(f"  {path.name}: {rows_checked} rows of Tables 1, 3, 4, 5, 7, 8 checked against CSV records; "
+                print(f"  {path.name}: {rows_checked} rows of Tables 1, 3, 4, 5, 8, 9, 10, 13 checked against CSV records; "
                       f"numbering of tables/figures and references — {'OK' if not problems else str(len(problems)) + ' problem(s)'}")
                 for p in problems:
                     failed = True
