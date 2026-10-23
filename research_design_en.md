@@ -53,7 +53,7 @@ The study:
 
 1. uses the latest inventory submission (CRT 2026, 1990–2024), compares it with the two previous reporting cycles (CRF 2023 and CRT 2025) and quantifies how recalculations change the historical series and the model base;
 2. works at process level, with activity data and intensities for 15 branches, and tests their comparability with national statistics without equating cement with clinker or national output with a narrow technological stream;
-3. applies mitigation factors to all major mineral, metal and chemical process branches, extending mitigation beyond cement, and tests them against published pathways;
+3. applies mitigation factors to all major mineral, metal and chemical process branches and tests them against published pathways;
 4. separates activity growth from process intensity and shows which of the two dominates the 2050 outcome; and
 5. provides a transparent, versioned input dataset, scripts, a LEAP import workbook and a checked reference library.
 
