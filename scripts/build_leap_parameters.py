@@ -6,6 +6,10 @@ replaces base_t with the CRT values of the inventory's last year, taken from
 the subcategory emissions extracted from Table 2(I).A-H. Only the gas of each
 branch is used (CO2 for sinter; CH4 of 2.C.1 is outside the boundary).
 
+In the CRT 2026 journal version, branch 349 (other process uses of carbonates,
+2.A.4) keeps f = 1.00 in Moderate and Ambitious (FACTOR_OVERRIDES); the archived
+CRT 2025 parameters keep the mineral-group factors.
+
 usage: build_leap_parameters.py --inventory crt2026
 writes data/metadata/leap_scenario_parameters_crt2026.csv
 """
@@ -35,6 +39,16 @@ BRANCHES = {
     "Calcium carbide": (["2.B.5.b"], "co2_kt"),
 }
 
+# Journal version (decision of 23 October 2026): no lever is found in the
+# literature for 2.A.4.a+b, and none can be attached to 2.A.4.d, a residual
+# without identified end use, so 2.A.4 keeps f = 1.00 as in the literature
+# factor sets. The mineral-group factors for 2.A.4 remain a sensitivity variant
+# (scripts/analyze_leap_sensitivity.py).
+FACTOR_OVERRIDES = {
+    "crt2026": {"Other carbonate uses": {k: "1.00" for k in (
+        "moderate_f2030", "moderate_f2050", "ambitious_f2030", "ambitious_f2050")}},
+}
+
 VERSION = selected_version("crt2026")
 LAST = VERSIONS[VERSION]["last_year"]
 SUFFIX = VERSIONS[VERSION]["suffix"]
@@ -52,6 +66,7 @@ for row in rows:
     codes, column = BRANCHES[row["process"]]
     kt = sum(float(crt[code][column] or 0) for code in codes)
     row["base_t"] = f"{kt * 1000:.3f}"
+    row.update(FACTOR_OVERRIDES.get(VERSION, {}).get(row["process"], {}))
 
 with OUTPUT.open("w", encoding="utf-8", newline="") as handle:
     writer = csv.DictWriter(handle, fieldnames=rows[0].keys(), lineterminator="\n")

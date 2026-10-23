@@ -2,7 +2,7 @@ branch_id,process,group,gas,base_t,leap_unit,moderate_f2030,moderate_f2050,ambit
 344,Cement clinker,Mineral industry,CO2,4459855.000,Metric Tonne,0.85,0.60,0.70,0.30
 345,Lime,Mineral industry,CO2,744159.000,Metric Tonne,0.85,0.60,0.70,0.30
 347,Glass,Mineral industry,CO2,103517.000,Metric Tonne,0.85,0.60,0.70,0.30
-349,Other carbonate uses,Mineral industry,CO2,3917509.000,Metric Tonne,0.85,0.60,0.70,0.30
+349,Other carbonate uses,Mineral industry,CO2,3917509.000,Metric Tonne,1.00,1.00,1.00,1.00
 357,Pig iron,Metal industry,CO2,5614555.233,Metric Tonne,0.90,0.65,0.75,0.35
 359,Steel,Metal industry,CO2,531409.735,Metric Tonne,0.90,0.65,0.75,0.35
 365,Sinter,Metal industry,CO2,1223677.811,Metric Tonne,0.90,0.65,0.75,0.35
