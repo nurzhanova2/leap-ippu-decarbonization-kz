@@ -28,7 +28,7 @@ iea2020steel,"scenario_rationale #2; levers L14, L34-L36",verified; DOI added,PD
 iea2021nze,"levers L04-L05, L15",verified; DOI added,PDF in data/raw/literature; Crossref,10.1787/c8328405-en,Corrected version used
 iea2021ammonia,levers L26-L27,verified; DOI added,PDF in data/raw/literature; Crossref,10.1787/f6daa4a0-en,
 iea2023nze,"levers L06, L16, L25",verified,PDF in data/raw/literature,,DOI not found in Crossref
-bashmakov2022industry,"levers L09, L17, L24",verified,PDF in data/raw/literature (p. 1161 citation); Crossref,10.1017/9781009157926.013,pp. 1161-1244
+bashmakov2022industry,"levers L09, L17, L24; manuscript 1 (IAM paragraph)",verified,PDF in data/raw/literature (p. 1161 citation); Crossref,10.1017/9781009157926.013,"pp. 1161-1244; IAM statements checked in the PDF: p. 1163 (executive summary), p. 1200 (top-down IAMs and industrial processes)"
 gcca2021concrete,levers L07-L08,verified,PDF in data/raw/literature,,DOI not found
 eula2023pathway,levers L11-L12,verified,PDF in data/raw/literature,,DOI not found
 jrc2007lvicaaf,levers L28-L31,verified,"PDF in data/raw/literature (title page, August 2007)",,DOI not found
@@ -45,3 +45,6 @@ kazakhstan2023crf,data source (comparison),verified,data/metadata/source_registr
 kazakhstan2023nir,data source (comparison),verified,data/metadata/source_registry.csv (kazakhstan_nir_2023),,DOI not found
 bns2025industrial,data source; lever L10; BNS check,verified,data/metadata/source_registry.csv (bns_*),,DOI not found
 mne2024forecast,growth variant 'official',verified,PDF in data/raw/official/mne_forecast_2025_2029_2024-09 (p. 1),,DOI not found
+forster2007changes,"manuscript 2.1, 3.3 (AR4 GWP)",added,"PDF in data/raw/literature/ipcc_ar4_wg1_ch2 (Table 2.14, p. 212; citation from chapter title page)",,"GWP100 AR4: CH4 25, N2O 298, SF6 22,800, HFC-134a 1,430, CF4 7,390; pp. 129-234; DOI not found via Crossref"
+kermeli2019cement,manuscript 1 (IAM paragraph),added; abstract verified,Crossref API record of the DOI; abstract on PBL publication page (pbl.nl/en/publications/the-scope-for-better-industry-representation-in-long-term-energy-models-modeling-the-cement-industry),10.1016/j.apenergy.2019.01.252,"Cited claim from abstract, p. 964: most global IAMs barely represent the cement subsector or do not cover all important processes; full text not accessed (ScienceDirect, HAL blocked)"
+edelenbosch2017comparing,manuscript 1 (IAM paragraph),added; abstract verified,Crossref API record of the DOI; abstract on PBL publication page (pbl.nl/en/node/6489),10.1016/j.energy.2017.01.017,"Cited claims from abstract, p. 701: wide divergence after 2050 (203-451 EJ/yr); analysing sub-sectors separately (cement) improves interpretation and accuracy; full text not accessed"

@@ -1,12 +1,18 @@
 # Industrial process emissions in Kazakhstan: inventory harmonisation and exploratory LEAP pathways to 2050
 
+Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
+¹ Astana IT University, Astana, Kazakhstan  
+² Harvard University, Cambridge, USA
+
+Corresponding author: [to be confirmed]; e-mail: [to be confirmed]
+
 Русская версия: [manuscript_full_ru.md](manuscript_full_ru.md).
 
-> **Status (19 October 2026).** Journal version on the CRT 2026 inventory (1990–2024). Sections 1–5 are drafted. All numbers are taken from the `_crt2026` files in `data/processed/`, and every in-text reference is in [references.bib](references.bib). The archived conference version (CRT 2025) is in [manuscript_historical_results_discussion_en.md](manuscript_historical_results_discussion_en.md) and is not changed.
+> **Status (22 October 2026).** Journal version on the CRT 2026 inventory (1990–2024), compared with the CRF 2023 and CRT 2025 reporting cycles. Sections 1–5 are drafted. All numbers are taken from the `_crt2026` files in `data/processed/`, and every in-text reference is in [references.bib](references.bib). The archived conference version (CRT 2025) is in [manuscript_historical_results_discussion_en.md](manuscript_historical_results_discussion_en.md) and is not changed.
 
 ## Abstract
 
-Industrial process emissions cannot be removed by decarbonising energy supply alone, yet scenario studies for Kazakhstan seldom represent them at process level. This study combines Kazakhstan's 2026 greenhouse-gas inventory submission (CRT 2026, 1990–2024) with an exploratory LEAP model of 15 process-emission branches that cover 85.6% of emissions from industrial processes and product use (IPPU) in 2024. According to CRT 2026, IPPU emissions fell from 18,018 kt CO2eq in 1990 to 7,705 kt CO2eq in 1996 and rose to 25,790 kt CO2eq in 2024. Recalculations relative to the previous submission lowered the series in every year, by 20.8% in 1990, mainly through sinter. In 2021, inventory activity data agree exactly with national production statistics for clinker, lime, crude steel and ferroalloys, whereas apparent differences for pig iron and zinc reflect plant- and stream-level boundaries. From a 2024 base of 22,088 kt CO2eq, the Moderate and Ambitious scenarios reduce included emissions to 19,418 and 16,072 kt CO2eq in 2030 and to 13,896 and 7,236 kt CO2eq in 2050. Literature-based factors support the 2050 Moderate level (14,009 kt CO2eq) but imply slower reductions before 2030. About one fifth of the avoided emissions comes from the use of limestone and dolomite (2.A.4.d), a residual inventory estimate without an identified end use. Under plausible activity growth, the remaining-emissions factors matter about 2.5–3 times more than growth in 2050; only sustained growth of physical output of about 3% per year reverses this. The pathways are exploratory results for a defined process boundary, not forecasts or an assessment of national targets.
+Industrial process emissions cannot be removed by decarbonising energy supply alone, yet scenario studies for Kazakhstan seldom represent them at process level. This study tests whether inventory activity data are a reliable and comparable basis for process-level modelling and builds an exploratory LEAP model of 15 branches covering 85.6% of 2024 emissions from industrial processes and product use (IPPU) in Kazakhstan's 2026 inventory submission (CRT 2026, 1990–2024). IPPU emissions fell from 18,018 (1990) to 7,705 (1996) and rose to 25,790 kt CO2eq (2024). In CO2 from mineral, chemical and metal industry, CRT 2025 differs from CRF 2023 by +0.06% (2020) and −1.94% (2021), whereas CRT 2026 lowered the series in every year, by 20.8% in 1990, mainly through sinter. In 2021, inventory activity data agree exactly with national production statistics for clinker, lime, crude steel and ferroalloys; apparent differences for pig iron and zinc reflect plant and stream boundaries. From a 2024 base of 22,088 kt CO2eq, Moderate and Ambitious scenarios reduce included emissions to 19,418 and 16,072 kt CO2eq in 2030 and to 13,896 and 7,236 in 2050. Literature-based factors support the 2050 Moderate level (14,009 kt CO2eq) but imply slower reductions before 2030. About one fifth of avoided emissions comes from limestone and dolomite use (2.A.4.d), an inventory residual without identified end use. Under plausible growth, remaining-emissions factors matter 2.5–3 times more than growth in 2050; only sustained output growth of about 3% per year reverses this. The pathways are exploratory, not forecasts or assessments of national targets.
 
 **Keywords:** Kazakhstan; industrial processes and product use; greenhouse-gas inventory; LEAP; decarbonisation scenarios; sensitivity analysis
 
@@ -16,21 +22,23 @@ Industrial processes and product use (IPPU) form a distinct part of national gre
 
 In Kazakhstan, IPPU emissions reached 25,789.9 kt CO2eq in 2024, 43.1% above their 1990 level, according to the 2026 inventory submission (Republic of Kazakhstan, 2026a). The updated NDC sets an economy-wide reduction of 15% (unconditional) and 25% (conditional) by 2030 relative to 1990 (Government of the Republic of Kazakhstan, 2023, p. 4), and the Strategy for achieving carbon neutrality by 2060 was approved in 2023 (President of the Republic of Kazakhstan, 2023).
 
+Global integrated assessment models (IAMs), which underpin long-term mitigation pathways in the IPCC assessments, represent these emissions only coarsely. Although the cement industry emits around 6% of global CO2, most global IAMs barely represent this subsector or do not cover all its important processes (Kermeli et al., 2019, p. 964). A comparison of long-term energy models found that projections of industrial energy demand diverge widely after 2050 and that analysing each industrial sub-sector separately, as shown for cement, improves the interpretation and accuracy of the outcomes (Edelenbosch et al., 2017, p. 701). The IPCC concludes that, because of their top-down perspective, IAMs have not yet been able to represent the broad variety of industrial technologies and processes, and that options such as material efficiency and new primary processes remain under-represented (Bashmakov et al., 2022, pp. 1163, 1200). In most global IAMs, industry is therefore typically described by aggregate sectors and regions rather than by the process-level activity data that countries report in their greenhouse-gas inventories. Such aggregation typically matters most for resource-intensive economies in transition, where a few processes dominate: in Kazakhstan, pig iron, cement clinker, other process uses of carbonates and ferroalloys account for 80.4% of the process emissions modelled in this study in 2024 (Table 1). Representing such economies at process level requires activity data that are reliable and comparable across the national inventory, national statistics and successive reporting cycles.
+
 Most quantitative pathways for Kazakhstan are energy-system studies. Zhakiyev et al. (2023) use a TIMES model to compare a reference scenario with a carbon-neutrality scenario to 2060; De Miglio and Bakdolotov (2024) explore the energy sector under a user-defined risk criterion; Cassetti et al. (2023) develop scenarios, including a net-zero pathway, for four countries of the Central Asian and Caspian region; and Zhakiyev, Kayisli, et al. (2025) forecast emissions from the energy and industrial sectors under scenarios with a high share of renewables. Reviews examine the region's energy transition, policies and reliance on fossil fuels (Radovanović et al., 2021; Zhakiyev, Khamzina, et al., 2025). Studies of Kazakhstan's industry examine carbon capture hubs (Khoyashov et al., 2024), the emissions trading system (Khussain et al., 2025) and the decarbonisation of mining and steel (Aubakirova et al., 2023; Menzies et al., 2024; Holtz et al., 2025).
 
 For bottom-up modelling of industry, LEAP (Heaps, 2022) has been applied to technology pathways of cement and steel: for example, the G-LEAP model for China's cement industry (Tan et al., 2022), a combined LEAP-LCA perspective (Dang et al., 2026) and LEAP-based simulations of iron and steel production, including hydrogen metallurgy (Duan et al., 2022; Wan & Li, 2024). These studies show the value of representing processes explicitly, but their parameters belong to other industrial systems.
 
-Khamzina et al. (2026) provide the closest precedent: Kazakhstan-specific IPPU scenarios to 2040 (without, with current and with additional measures), built from category-level trends of the national inventory and a cement material-efficiency measure supported by molecular modelling. This study complements that work in four respects. First, it uses the latest inventory submission (CRT 2026, 1990–2024) and shows that recalculations between submissions change the 1990 level by about one fifth. Second, it works at process level, with activity data and intensities for 15 branches, and tests their comparability with national statistics. Third, it applies mitigation factors to all major mineral, metal and chemical process branches, extending mitigation beyond cement, and tests them against published pathways. Fourth, it separates activity growth from process intensity and shows which of the two dominates the 2050 outcome. The results of the two studies are not directly comparable: Khamzina et al. (2026) cover all IPPU emissions, including F-gases, to 2040, whereas this study covers 85.6% of IPPU emissions in 2024, without F-gases, to 2050.
+Khamzina et al. (2026) provide the closest precedent: Kazakhstan-specific IPPU scenarios to 2040 (without, with current and with additional measures), built from category-level trends of the national inventory and a cement material-efficiency measure supported by molecular modelling. This study complements that work in four respects. First, it uses the latest inventory submission (CRT 2026, 1990–2024), compares it with the two previous reporting cycles (CRF 2023 and CRT 2025) and shows that recalculations between submissions change the 1990 level by about one fifth. Second, it works at process level, with activity data and intensities for 15 branches, and tests their comparability with national statistics. Third, it applies mitigation factors to all major mineral, metal and chemical process branches, extending mitigation beyond cement, and tests them against published pathways. Fourth, it separates activity growth from process intensity and shows which of the two dominates the 2050 outcome. The results of the two studies are not directly comparable: Khamzina et al. (2026) cover all IPPU emissions, including F-gases, to 2040, whereas this study covers 85.6% of IPPU emissions in 2024, without F-gases, to 2050.
 
-The article addresses four questions: (1) how Kazakhstan's IPPU emissions and their composition changed in 1990–2024; (2) how the CRT 2026 recalculations change the historical series and the model base; (3) to what extent apparent differences between national statistics and inventory activity data arise from product and process boundaries; and (4) how included process emissions evolve to 2030 and 2050 under exploratory mitigation factors, literature-based factors and alternative activity growth. Section 2 describes the data and methods, Section 3 reports the results, Section 4 discusses them, and Section 5 concludes.
+The aim of this article is to assess the reliability and comparability of the activity data that underlie Kazakhstan's IPPU inventory as a basis for process-level LEAP modelling, and to use these data for exploratory pathways to 2050. Reliability and comparability are tested against national production statistics, across three reporting cycles (CRF 2023, CRT 2025 and CRT 2026) and against the process boundaries of the model. The article shows that the answer lies in matching the product and the boundary: where the inventory and the statistics describe the same product within the same boundary, they agree exactly, and the apparent discrepancies arise where they do not. The article addresses four questions: (1) how Kazakhstan's IPPU emissions and their composition changed in 1990–2024; (2) how recalculations across three reporting cycles (CRF 2023, CRT 2025 and CRT 2026) change the historical series and the model base; (3) to what extent apparent differences between national statistics and inventory activity data arise from product and process boundaries; and (4) how included process emissions evolve to 2030 and 2050 under exploratory mitigation factors, literature-based factors and alternative activity growth. Section 2 describes the data and methods, Section 3 reports the results, Section 4 discusses them, and Section 5 concludes.
 
 ## 2. Data and methods
 
 ### 2.1. Inventory data
 
-The study uses Kazakhstan's 2026 greenhouse-gas inventory submission to the UNFCCC: the Common Reporting Tables (CRT 2026; Republic of Kazakhstan, 2026a), which cover 1990–2024, and the National Inventory Document (NID 2026; Republic of Kazakhstan, 2026b). Total IPPU emissions by category are taken from CRT Table 2(I), and emissions and activity data by subcategory from Tables 2(I).A–H. The previous submission (CRT 2025, 1990–2023; Republic of Kazakhstan, 2025a) is used only to quantify recalculations. The methodological references for the included categories are the 2006 IPCC Guidelines (IPCC, 2006) and the 2019 Refinement (IPCC, 2019).
+The study uses Kazakhstan's 2026 greenhouse-gas inventory submission to the UNFCCC: the Common Reporting Tables (CRT 2026; Republic of Kazakhstan, 2026a), which cover 1990–2024, and the National Inventory Document (NID 2026; Republic of Kazakhstan, 2026b). Total IPPU emissions by category are taken from CRT Table 2(I), and emissions and activity data by subcategory from Tables 2(I).A–H. Two previous reporting cycles are used only to quantify recalculations: the 2023 submission in the Common Reporting Format (CRF 2023, 1990–2021; Republic of Kazakhstan, 2023) and the first CRT submission (CRT 2025, 1990–2023; Republic of Kazakhstan, 2025a). All three submissions are compared for the common years 1990–2021, and CRT 2025 and CRT 2026 also for 2022–2023. The methodological references for the included categories are the 2006 IPCC Guidelines (IPCC, 2006) and the 2019 Refinement (IPCC, 2019).
 
-All aggregate values are in kt CO2eq with 100-year global warming potentials (GWP100) from the IPCC Fifth Assessment Report: CO2 = 1, CH4 = 28 and N2O = 265 (Myhre et al., 2013, Table 8.7, p. 714). These are the values that Parties use for reporting under the enhanced transparency framework (UNFCCC, 2019, decision 18/CMA.1, annex, para. 37). Both CRT 2025 and CRT 2026 use AR5 GWPs, so differences between them are recalculations rather than metric effects.
+All aggregate values are in kt CO2eq with 100-year global warming potentials (GWP100) from the IPCC Fifth Assessment Report: CO2 = 1, CH4 = 28 and N2O = 265 (Myhre et al., 2013, Table 8.7, p. 714). These are the values that Parties use for reporting under the enhanced transparency framework (UNFCCC, 2019, decision 18/CMA.1, annex, para. 37). Both CRT 2025 and CRT 2026 use AR5 GWPs, so differences between them are recalculations rather than metric effects. CRF 2023 uses GWPs from the Fourth Assessment Report (AR4): CH4 = 25, N2O = 298 and SF6 = 22,800 (Forster et al., 2007, Table 2.14, p. 212). Its CO2eq totals by category were recalculated from the reported gas components (CRF Table 2(I)s1) with these values; HFCs and PFCs are reported only in CO2eq and were taken as reported. A CRF–CRT difference in CO2eq therefore combines recalculation and the change of GWPs. CO2 does not depend on the GWP set, so the comparison of CRF 2023 with CRT 2025 is made primarily for CO2 and, to compare the same categories, for the sum of mineral, chemical and metal industry (2.A–2.C), the categories for which CRF Table 2(I)s1 reports subcategories. CO2eq differences are shown alongside, with this caveat.
 
 ### 2.2. Activity data and national statistics
 
@@ -191,15 +199,34 @@ Metal industry (2.C) remained the largest category, but its share fell from 76.3
 
 *Figure 2. Composition of Kazakhstan's IPPU emissions by IPCC category, 1990–2024, kt CO2eq (AR5 GWP100). Source: CRT 2026, Table 2(I) (Republic of Kazakhstan, 2026a); authors' calculations.*
 
-### 3.3. Recalculations between CRT 2025 and CRT 2026
+### 3.3. Recalculations across three reporting cycles
 
-CRT 2026 reports lower total IPPU emissions than CRT 2025 in every year of 1990–2023 (Figure 3): by 4,723.0 kt CO2eq (20.8%) in 1990, by 7,325.0 kt CO2eq (44.8%) in 1998, the largest relative difference, and by 2,890.4 kt CO2eq (10.8%) in 2023. Because both submissions use AR5 GWPs, the differences are recalculations. In 2023, the change is concentrated in metal industry (−2,609.2 kt CO2eq) and mineral industry (−512.3 kt CO2eq), partly offset by chemical industry (+131.6 kt CO2eq) and F-gases (+99.5 kt CO2eq). The sinter recalculation accounts for 94.1% of the difference in 1990, 96.3% in 1996 and 85.2% in 2023. Table 7 lists the main subcategory recalculations and the reasons given in NID 2026.
+Table 7 compares total IPPU emissions in the three submissions for selected common years. Between CRF 2023 and CRT 2025, CO2 emissions from mineral, chemical and metal industry (2.A–2.C) differ by less than 0.3% in 27 of the 32 years. The larger differences, in 2012–2015 (−0.59% to −3.72%) and 2021 (−1.94%), come from two categories: other process uses of carbonates (2.A.4), whose limestone and dolomite residual was recalculated for the whole series with new data from metallurgical plants and clinker producers (NID 2025, pp. 167–168, 171), and ferroalloys (2.C.2) in 2012–2015. In 2021, the change in 2.A.4 (−468.1 kt CO2) is slightly larger than the total difference (−464.2 kt CO2); in 2015, 2.A.4 accounts for −695.4 of −875.8 kt CO2.
+
+**Table 7. Total IPPU emissions in three reporting cycles, selected years, 1990–2021.**
+
+| Year | CRF 2023, kt CO2eq (AR4) | CRT 2025, kt CO2eq (AR5) | CRT 2026, kt CO2eq (AR5) | CRT 2025 vs CRF 2023: CO2eq | CRT 2025 vs CRF 2023: CO2, 2.A–2.C | CRT 2026 vs CRT 2025: CO2eq | CRT 2026 vs CRT 2025: CO2, 2.A–2.C |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1990 | 22,737.4 | 22,741.3 | 18,018.3 | +0.02% | 0.00% | −20.77% | −20.80% |
+| 1996 | 12,257.2 | 12,257.8 | 7,705.1 | 0.00% | 0.00% | −37.14% | −37.19% |
+| 2000 | 17,341.3 | 17,329.5 | 11,921.0 | −0.07% | 0.00% | −31.21% | −31.71% |
+| 2005 | 20,853.7 | 20,823.6 | 16,305.4 | −0.14% | +0.01% | −21.70% | −22.40% |
+| 2010 | 20,182.9 | 20,107.7 | 16,883.7 | −0.37% | +0.06% | −16.03% | −17.75% |
+| 2015 | 25,774.8 | 24,772.3 | 20,904.3 | −3.89% | −3.72% | −15.61% | −17.18% |
+| 2020 | 27,031.4 | 26,999.5 | 23,105.0 | −0.12% | +0.06% | −14.42% | −16.26% |
+| 2021 | 27,083.9 | 26,553.7 | 22,562.7 | −1.96% | −1.94% | −15.03% | −17.13% |
+
+Source: CRF 2023, Table 2(I)s1; CRT 2025 and CRT 2026, Table 2(I) (Republic of Kazakhstan, 2023, 2025a, 2026a); authors' calculations; `data/processed/inventory_submissions_ippu_comparison_1990_2021_crt2026.csv`. CRF 2023 CO2eq is recalculated from gas components with AR4 GWPs, so CO2eq differences between CRF 2023 and CRT 2025 combine recalculation and the change of GWPs; CO2 differences do not depend on GWPs.
+
+For 2020 and 2021, a like-for-like comparison gives small differences. In CO2 for the same categories (2.A–2.C), CRT 2025 differs from CRF 2023 by +13.4 kt (+0.06%) in 2020 and −464.2 kt (−1.94%) in 2021. For total IPPU CO2, the differences are +211.7 kt (+0.87%) and −297.1 kt (−1.23%); they also include the remaining categories (2.D–2.H), whose CO2 is 198.3 and 167.1 kt higher in CRT 2025. For total CO2eq, the differences are −31.9 kt (−0.12%) and −530.3 kt (−1.96%). Their non-CO2 part (−243.6 and −233.2 kt CO2eq) is largely a metric effect: N2O emissions by mass are identical in the two submissions (0.657 kt in 2020 and 0.769 kt in 2021), and HFCs are 8.8% and 7.7% lower in CO2eq, which is of the size expected from the change of GWPs (for HFC-134a, 1,430 in AR4 and 1,300 in AR5, or −9.1%; Forster et al., 2007, Table 2.14, p. 212; Myhre et al., 2013, Table 8.7, p. 714) but cannot be separated from recalculation without species-level data.
+
+The step from CRT 2025 to CRT 2026 is of a different order. CRT 2026 reports lower total IPPU emissions than CRT 2025 in every year of 1990–2023 (Figure 3): by 4,723.0 kt CO2eq (20.8%) in 1990, by 7,325.0 kt CO2eq (44.8%) in 1998, the largest relative difference, and by 2,890.4 kt CO2eq (10.8%) in 2023. Because both submissions use AR5 GWPs, the differences are recalculations. In 2023, the change is concentrated in metal industry (−2,609.2 kt CO2eq) and mineral industry (−512.3 kt CO2eq), partly offset by chemical industry (+131.6 kt CO2eq) and F-gases (+99.5 kt CO2eq). The sinter recalculation accounts for 94.1% of the difference in 1990, 96.3% in 1996 and 85.2% in 2023. Table 8 lists the main subcategory recalculations and the reasons given in NID 2026.
 
 ![Figure 3](../figures/figure_3_crt_2025_vs_crt_2026_total_ippu_comparison_crt2026.png)
 
 *Figure 3. Recalculation of total IPPU emissions between the CRT 2025 and CRT 2026 submissions, 1990–2023, % of CRT 2025. Upper panel: total CO2eq (AR5 GWP100 in both submissions); lower panel: CO2. Source: CRT 2025 and CRT 2026, Table 2(I) (Republic of Kazakhstan, 2025a, 2026a); authors' calculations.*
 
-**Table 7. Main subcategory recalculations, CRT 2025 → CRT 2026, kt CO2eq (AR5 GWP100).**
+**Table 8. Main subcategory recalculations, CRT 2025 → CRT 2026, kt CO2eq (AR5 GWP100).**
 
 | Subcategory | 2023 | 1990 | Reason (NID 2026) |
 |---|---|---|---|
@@ -216,9 +243,9 @@ The recalculations change the historical narrative. For the same years, growth f
 
 ### 3.4. Activity-data comparability at process level
 
-Agreement between BNS and inventory activity data depends on whether the two indicators have the same product definition and boundary (Table 8). Clinker, lime, crude steel and total ferroalloy output agree exactly in 2021. Two large apparent differences compare different populations. For zinc, BNS reports total unwrought zinc, whereas the inventory reports zinc produced from Waelz cakes in Waelz kilns at one plant (NID 2025, p. 200). For pig iron, the inventory uses integrated-plant data with coke, limestone and carbon-balance inputs (NID 2025, pp. 179–184), so the 11.8% difference is not an established inconsistency. For primary aluminium, the published BNS long series combines aluminium and aluminium oxide, so no valid comparison is possible (NID 2025, pp. 194–195).
+Agreement between BNS and inventory activity data depends on whether the two indicators have the same product definition and boundary (Table 9). Clinker, lime, crude steel and total ferroalloy output agree exactly in 2021. Two large apparent differences compare different populations. For zinc, BNS reports total unwrought zinc, whereas the inventory reports zinc produced from Waelz cakes in Waelz kilns at one plant (NID 2025, p. 200). For pig iron, the inventory uses integrated-plant data with coke, limestone and carbon-balance inputs (NID 2025, pp. 179–184), so the 11.8% difference is not an established inconsistency. For primary aluminium, the published BNS long series combines aluminium and aluminium oxide, so no valid comparison is possible (NID 2025, pp. 194–195).
 
-**Table 8. Comparability of BNS and inventory activity data, 2021, Mt.**
+**Table 9. Comparability of BNS and inventory activity data, 2021, Mt.**
 
 | Process | BNS | CRT 2026 | Status | Interpretation |
 |---|---:|---:|---|---|
@@ -236,9 +263,9 @@ For 2024, the revised BNS series give the same year-on-year change as CRT 2026 f
 
 ### 3.5. Main scenarios
 
-With constant activity, included emissions fall from 22,088 kt CO2eq in 2024 to 19,418 kt CO2eq in 2030 and 13,896 kt CO2eq in 2050 under Moderate mitigation, and to 16,072 and 7,236 kt CO2eq under Ambitious mitigation (Table 9, Figure 4).
+With constant activity, included emissions fall from 22,088 kt CO2eq in 2024 to 19,418 kt CO2eq in 2030 and 13,896 kt CO2eq in 2050 under Moderate mitigation, and to 16,072 and 7,236 kt CO2eq under Ambitious mitigation (Table 10, Figure 4).
 
-**Table 9. Main scenarios, kt CO2eq (AR5 GWP100).**
+**Table 10. Main scenarios, kt CO2eq (AR5 GWP100).**
 
 | Scenario | 2030 | 2050 | Reduction vs Baseline, 2030 | Reduction vs Baseline, 2050 |
 |---|---:|---:|---:|---:|
@@ -262,9 +289,9 @@ About one fifth of the avoided emissions comes from 2.A.4.d, for which no abatem
 
 ### 3.6. Literature-based factors and activity growth
 
-At constant activity, the literature central factors give 21,036 kt CO2eq in 2030 and 14,009 kt CO2eq in 2050 (Table 10). In 2050 this is close to Moderate (13,896 kt CO2eq); in 2030 it is higher than Moderate (19,418 kt CO2eq), so the presented factors assume earlier reductions than the literature supports. The literature low factors give 7,169 kt CO2eq in 2050, close to Ambitious (7,236 kt CO2eq).
+At constant activity, the literature central factors give 21,036 kt CO2eq in 2030 and 14,009 kt CO2eq in 2050 (Table 11). In 2050 this is close to Moderate (13,896 kt CO2eq); in 2030 it is higher than Moderate (19,418 kt CO2eq), so the presented factors assume earlier reductions than the literature supports. The literature low factors give 7,169 kt CO2eq in 2050, close to Ambitious (7,236 kt CO2eq).
 
-**Table 10. Included emissions by factor set and growth variant, kt CO2eq (AR5 GWP100).**
+**Table 11. Included emissions by factor set and growth variant, kt CO2eq (AR5 GWP100).**
 
 | Case, 2030 | Zero | Trend to 2030 | Official 2025–2029 | 1.5% per year | Stress test |
 |---|---:|---:|---:|---:|---:|
@@ -284,15 +311,15 @@ At constant activity, the literature central factors give 21,036 kt CO2eq in 203
 | Literature central | 14,009 | 17,988 | 19,440 | 20,631 | 33,779 |
 | Literature high | 20,063 | 24,913 | 27,438 | 29,547 | 46,403 |
 
-Source: `data/processed/leap_ippu_sensitivity_summary_2030_2050_crt2026.csv`; authors' calculations. "-growth" cases use the factors of the main scenarios; with zero growth they equal Table 9.
+Source: `data/processed/leap_ippu_sensitivity_summary_2030_2050_crt2026.csv`; authors' calculations. "-growth" cases use the factors of the main scenarios; with zero growth they equal Table 10.
 
 ![Figure 6](../figures/figure_6_leap_ippu_growth_sensitivity_2024_2050_crt2026.png)
 
 *Figure 6. Included IPPU process emissions with activity growth, Kazakhstan, 2024–2050, kt CO2eq (AR5 GWP100). (a) Factors of the main scenarios; (b) literature-based factors. Lines: trend to 2030; bands: range across the four plausible growth variants (the stress test is not shown); grey dots: main scenarios with zero growth. Source: CRT 2026 inventory 2024 base (Republic of Kazakhstan, 2026a); Ministry of National Economy of the Republic of Kazakhstan (2024); literature factors (Table 5); authors' calculations.*
 
-In 2050, the factors matter more than activity growth under all plausible growth variants (Table 11). Across factor sets, 2050 emissions span 16,230 kt CO2eq. Across growth variants, they span 5,431 kt CO2eq if growth stops by 2030 and 6,622 kt CO2eq if activity grows by 1.5% per year to 2050; the factors therefore matter about 2.5–3 times more than growth. The conclusion stops holding only in the stress test, in which growth spans 19,770 kt CO2eq. In 2030, growth matters more than the factors: 7,681 against 5,066 kt CO2eq.
+In 2050, the factors matter more than activity growth under all plausible growth variants (Table 12). Across factor sets, 2050 emissions span 16,230 kt CO2eq. Across growth variants, they span 5,431 kt CO2eq if growth stops by 2030 and 6,622 kt CO2eq if activity grows by 1.5% per year to 2050; the factors therefore matter about 2.5–3 times more than growth. The conclusion stops holding only in the stress test, in which growth spans 19,770 kt CO2eq. In 2030, growth matters more than the factors: 7,681 against 5,066 kt CO2eq.
 
-**Table 11. Ranges of 2050 emissions from growth and from factors, kt CO2eq (AR5 GWP100).**
+**Table 12. Ranges of 2050 emissions from growth and from factors, kt CO2eq (AR5 GWP100).**
 
 | Growth variants compared | Range from growth (central factors) | Range from factors (trend) | Factors / growth |
 |---|---:|---:|---:|
@@ -316,7 +343,7 @@ A percentage difference between BNS and inventory values is not, by itself, a me
 
 ### 4.2. Inventory recalculations and the base year
 
-The recalculations between CRT 2025 and CRT 2026 are large enough to change both the baseline and the historical narrative. The 1990 level is 20.8% lower, the growth from 1996 to 2023 is 210.0% instead of 118.4%, and the 2023 level of the model boundary is 12.6% lower, mainly because sinter was recalculated to avoid double counting. A scenario study calibrated to one submission is therefore not directly comparable with a study calibrated to another. For this reason the article uses the latest submission and reports both base levels (Table 2); the CRT 2026 base also removes the need for a 2023 proxy, because it contains reported data for 2024.
+Recalculations between reporting cycles are a source of uncertainty for the base of any scenario model, and their size differs from one cycle to the next. From CRF 2023 to CRT 2025, CO2 from mineral, chemical and metal industry changed by less than 0.3% in most years, and the changes were concentrated in a few categories and years, mainly in 2.A.4. From CRT 2025 to CRT 2026, the whole series moved: the 1990 level is 20.8% lower, the growth from 1996 to 2023 is 210.0% instead of 118.4%, and the 2023 level of the model boundary is 12.6% lower, mainly because sinter was recalculated to avoid double counting. This recalculation of the boundary in 2023 (−2,975.6 kt CO2eq) is larger than the emissions avoided by the Moderate scenario in 2030 (2,670 kt CO2eq). Category 2.A.4 was revised in two consecutive cycles: its CO2 in 2021 fell from 4,049.4 kt in CRF 2023 to 3,581.3 kt in CRT 2025 and 3,127.5 kt in CRT 2026, by 22.8% in total. A scenario study calibrated to one submission is therefore not directly comparable with a study calibrated to another, and the submission behind a model base needs to be stated. For this reason the article uses the latest submission and reports both base levels (Table 2); the CRT 2026 base also removes the need for a 2023 proxy, because it contains reported data for 2024. Comparisons across cycles also require a common metric: because CRF 2023 uses AR4 GWPs, a CO2eq comparison with CRT combines recalculation and the change of metric, and only CO2 or gas-by-gas data isolate the recalculation.
 
 ### 4.3. Category 2.A.4.d as an inventory uncertainty
 
@@ -340,11 +367,13 @@ First, the boundary covers 85.6% of IPPU emissions in 2024 and excludes F-gases,
 
 ## 5. Conclusions
 
-According to CRT 2026, Kazakhstan's IPPU emissions reached 25,789.9 kt CO2eq in 2024, 43.1% above 1990 and 234.7% above the 1996 minimum; the share of mineral industry rose to 35.8% and that of F-gases to 12.0%. The CRT 2026 recalculations lowered the series in every year, by 20.8% in 1990, mainly through sinter. Historical trends and model bases are therefore comparable only within the same submission.
+According to CRT 2026, Kazakhstan's IPPU emissions reached 25,789.9 kt CO2eq in 2024, 43.1% above 1990 and 234.7% above the 1996 minimum; the share of mineral industry rose to 35.8% and that of F-gases to 12.0%. Compared in CO2 for the same categories, CRT 2025 differed from CRF 2023 by less than 2% in 2020–2021, whereas the CRT 2026 recalculations lowered the series in every year, by 20.8% in 1990, mainly through sinter. Historical trends and model bases are therefore comparable only within the same submission.
 
 At process level, national statistics and inventory activity data agree for clinker, lime, crude steel and total ferroalloys, whereas pig iron, zinc and aluminium require plant- or stream-level boundaries. Differences between the two sources should be interpreted only after the product and the boundary have been matched.
 
 On the CRT 2026 inventory 2024 base of 22,088.3 kt CO2eq (85.6% of IPPU), the exploratory scenarios reduce included emissions to 19,418 and 13,896 kt CO2eq (Moderate) and to 16,072 and 7,236 kt CO2eq (Ambitious) in 2030 and 2050. Compared with literature-based factors, the presented factors front-load reductions before 2030, while the 2050 Moderate level is consistent with the literature central values (13,896 against 14,009 kt CO2eq). About one fifth of the avoided emissions comes from 2.A.4.d, a residual inventory estimate without an identified end use, which should be clarified with the inventory compilers before it is treated as a mitigation option. Under plausible growth, the remaining-emissions factors matter about 2.5–3 times more than activity growth in 2050; only sustained growth of physical output of about 3% per year reverses this.
+
+For integrated assessment models, the results indicate that process-level detail and activity data harmonised by product and boundary, documented with the inventory submission used, are a feasible input for representing the industrial process emissions of resource-intensive economies.
 
 Future work should replace the group factors with technology-explicit branches for clinker, iron and steel, ferroalloys and ammonia, add F-gases and link the process model to the Energy sector.
 
@@ -354,6 +383,7 @@ The data, parameters and scripts are in the project repository:
 - parameters: `data/metadata/leap_scenario_parameters_crt2026.csv`, `leap_sensitivity_factors.csv`, `leap_growth_variants.csv`, `leap_2a4_variants.csv`, `scenario_levers_literature.csv`;
 - LEAP import workbook: `outputs/leap_ippu_import/Kazakhstan_IPPU_LEAP_import_crt2026.xlsx`;
 - results: `data/processed/*_crt2026.csv`;
+- comparison of three reporting cycles: `scripts/compare_unfccc_versions.py --pair three_submissions` → `data/processed/inventory_submissions_ippu_comparison_1990_2021_crt2026.csv`;
 - scripts: `scripts/extract_ippu_emissions.py`, `extract_crt_subcategory_emissions.py`, `build_leap_parameters.py`, `fill_leap_import_template.py`, `analyze_ippu_timeseries.py`, `analyze_leap_scenarios.py`, `analyze_leap_sensitivity.py` (option `--inventory crt2026`);
 - sources with URLs and SHA-256: `data/metadata/source_registry.csv`.
 
@@ -375,9 +405,13 @@ De Miglio, R., & Bakdolotov, A. (2024). A “risk-induced” emission mitigation
 
 Duan, H., Hou, C., Yang, W., & Song, J. (2022). Towards lower CO2 emissions in iron and steel production: Life cycle energy demand-LEAP based multi-stage and multi-technique simulation. *Sustainable Production and Consumption*, *32*, 270–281. https://doi.org/10.1016/j.spc.2022.04.028
 
+Edelenbosch, O. Y., Kermeli, K., Crijns-Graus, W., Worrell, E., Bibas, R., Fais, B., Fujimori, S., Kyle, P., Sano, F., & van Vuuren, D. P. (2017). Comparing projections of industrial energy demand and greenhouse gas emissions in long-term energy models. *Energy*, *122*, 701–710. https://doi.org/10.1016/j.energy.2017.01.017
+
 European Commission. (2007). *Reference document on best available techniques for the manufacture of large volume inorganic chemicals – Ammonia, acids and fertilisers*. European IPPC Bureau, Joint Research Centre. https://eippcb.jrc.ec.europa.eu/sites/default/files/2019-11/lvic_aaf.pdf
 
 European Lime Association. (2023). *A pathway to negative CO2 emissions by 2050: The contribution of the lime industry to a carbon-neutral Europe*. https://eula.eu/wp-content/uploads/2023/09/WEB_EULA-2030-Climate-Roadmap_Lime-Acts_A4_v19.pdf
+
+Forster, P., Ramaswamy, V., Artaxo, P., Berntsen, T., Betts, R., Fahey, D. W., Haywood, J., Lean, J., Lowe, D. C., Myhre, G., Nganga, J., Prinn, R., Raga, G., Schulz, M., & Van Dorland, R. (2007). Changes in atmospheric constituents and in radiative forcing. In S. Solomon, D. Qin, M. Manning, Z. Chen, M. Marquis, K. B. Averyt, M. Tignor, & H. L. Miller (Eds.), *Climate change 2007: The physical science basis. Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change* (pp. 129–234). Cambridge University Press. https://www.ipcc.ch/site/assets/uploads/2018/02/ar4-wg1-chapter2-1.pdf
 
 Government of the Republic of Kazakhstan. (2023). *Updated nationally determined contribution of the Republic of Kazakhstan to the global response to climate change* (Approved by Decree of the Government of the Republic of Kazakhstan No. 313 of 19 April 2023; unofficial translation). Ministry of Ecology and Natural Resources of the Republic of Kazakhstan. https://unfccc.int/sites/default/files/NDC/2023-06/12updated%20NDC%20KAZ_Gov%20Decree313_19042023_en_cover%20page.pdf
 
@@ -399,6 +433,8 @@ IPCC. (2019). *2019 refinement to the 2006 IPCC guidelines for national greenhou
 
 Jayakumari, S., Canaguier, V., Dalaker, H., Van der Eijk, C., & Ksiazek, M. (2026). Developing optimized agglomerates for silicon and ferroalloys industries. In M. Tangstad, H. Rong, A. Valderhaug, B. Andresen, H. Dalaker, & I. G. Page (Eds.), *Silicon for the chemical and solar industry XVIII*. Fagbokforlaget. https://doi.org/10.55669/oa900823
 
+Kermeli, K., Edelenbosch, O. Y., Crijns-Graus, W., van Ruijven, B. J., Mima, S., van Vuuren, D. P., & Worrell, E. (2019). The scope for better industry representation in long-term energy models: Modeling the cement industry. *Applied Energy*, *240*, 964–985. https://doi.org/10.1016/j.apenergy.2019.01.252
+
 Khamzina, A., Samuratov, T., Omirgaliyev, R., Aldongarov, A., & Zhakiyev, N. (2026). Green cement production technology for reducing GHG emissions from the industrial sector of Kazakhstan. *Future Technology*, *5*(3), 295–308. https://doi.org/10.55670/fpll.futech.5.3.26
 
 Khoyashov, N., Serik, G., Togay, A., Abuov, Y., Alibekov, A., & Lee, W. (2024). Development of carbon capture and storage (CCS) hubs in Kazakhstan. *International Journal of Greenhouse Gas Control*, *138*, Article 104259. https://doi.org/10.1016/j.ijggc.2024.104259
@@ -418,6 +454,8 @@ Obrist, M. D., Kannan, R., Schmidt, T. J., & Kober, T. (2021). Decarbonization p
 President of the Republic of Kazakhstan. (2023). *Strategy of the Republic of Kazakhstan on achieving carbon neutrality by 2060* (Approved by Decree of the President of the Republic of Kazakhstan No. 121 of 2 February 2023; unofficial translation). https://unfccc.int/sites/default/files/resource/Carbon_Neutrlaity_Strategy_Kazakhstan_Eng_Oct2024.pdf
 
 Radovanović, M., Filipović, S., & Andrejević Panić, A. (2021). Sustainable energy transition in Central Asia: Status and challenges. *Energy, Sustainability and Society*, *11*(1), Article 49. https://doi.org/10.1186/s13705-021-00324-2
+
+Republic of Kazakhstan. (2023). *Kazakhstan. 2023 common reporting format (CRF) tables, 1990–2021* [Data set]. UNFCCC. https://unfccc.int/reports
 
 Republic of Kazakhstan. (2025a). *Kazakhstan. 2025 common reporting tables (CRT), 1990–2023* (Version KAZ-CRT-2025-V1.0) [Data set]. UNFCCC. https://unfccc.int/reports
 
