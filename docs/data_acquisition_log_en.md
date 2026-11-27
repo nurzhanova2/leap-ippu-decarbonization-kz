@@ -60,3 +60,54 @@ The workbook records a 2024 base year (Current Accounts use the latest inventory
 - In the LEAP import workbook the ferroalloy CH4 (branch 361) and nitric-acid N2O (branch 354) branches carry the template unit `Kilogramme`, but their values had been entered in tonnes (36.894 and 592.4). They are now written in kg: 36,894 and 592,400. CO2 branches remain in `Metric Tonne`. The workbook was regenerated with `scripts/fill_leap_import_template.py`; only these two branches changed.
 - Base values and f2030/f2050 factors were moved to `data/metadata/leap_scenario_parameters.csv`, which both scenario scripts now read. The scenario-results CSV and Figures 4–5 are byte-identical to the previous versions.
 - Documentation now states that the model is implemented in LEAP 2026.5.0.1 and computed using LEAP’s deterministic `Interp()` expressions (results reproduced in Python), and that 2024 Current Accounts use the latest inventory year (CRT 2025, 2023) as a proxy. The checks are listed in the [scenario protocol](leap_scenarios_2023_2050_en.md#verification).
+
+## 27 November 2026 — sources for the Energy sector (IPCC 1)
+
+The project is being extended from IPPU to the Energy sector (fuel combustion 1.A and fugitive emissions 1.B). The energy model is not built yet; this step only collects and extracts data.
+
+**Extracted from files already held.** `scripts/extract_energy_crt.py --inventory crt2026` reads CRT 2026 (1990–2024) and writes four files to `data/processed/`:
+
+| File | CRT tables | Content |
+|---|---|---|
+| `unfccc_energy_emissions_1990_2024_crt2026.csv` | Table1 | CO2, CH4, N2O and CO2eq (AR5: 28 and 265) by category 1.A, 1.B, 1.D |
+| `unfccc_energy_fuel_combustion_1990_2024_crt2026.csv` | Table1.A(a)s1–s4, Table1.D | fuel consumption (TJ), implied emission factors and emissions by category and fuel |
+| `unfccc_energy_reference_approach_1990_2024_crt2026.csv` | Table1.A(b), Table1.A(d) | production, imports, exports, stock change and apparent consumption by fuel; non-energy use |
+| `unfccc_energy_fugitive_1990_2024_crt2026.csv` | Table1.B.1, Table1.B.2 | fugitive emissions and activity data |
+
+Running the script without `--inventory` gives the same files for CRT 2025 (1990–2023, no suffix). Cells holding the notation keys NO, NE, NA or IE are left empty and listed in the `notation_keys` column.
+
+Check: the CO2eq of categories 1, 1.A, 1.B and their first-level subcategories equals Summary2 in all 35 years. The 2024 sector total is 290,056.5 kt CO2eq (1.A 250,804.9; 1.B 39,251.6). In the CRT itself the total fuel-consumption cell of 1.A.3.b.iv is empty for 1991–2022.
+
+**Downloaded on 27 November 2026.** 138 source files in new subfolders of `data/raw/`; the URL, date, size and SHA-256 of each are in `data/metadata/energy_source_manifest.csv`, and the source groups are in `data/metadata/source_registry.csv`.
+
+| Folder | Content |
+|---|---|
+| `data/raw/bns/energy_balance/` | BNS fuel and energy balance: xlsx for 2021–2025 (Russian and English editions), RAR archives for 1999–2020 (2003 and 2005 missing), dynamic series |
+| `data/raw/ipcc/` | 2006 IPCC Guidelines, Volume 2, chapters 1–4 |
+| `data/raw/official/power/` | Ministry of Energy forecast balances of electricity and capacity for 2025–2031 and 2026–2032, KEGOC annual reports 2022–2025, BNS power-plant and heat statistics |
+| `data/raw/official/energy_policy/` | gas-sector development plan 2025–2029, oil-refining concept to 2040, Ministry of Energy reports, Government-meeting briefing notes |
+| `data/raw/bns/drivers/` | population, GDP, housing stock, vehicle fleet, freight and passenger turnover, gas networks, household fuel-consumption surveys of 2018 and 2022 |
+| `data/raw/un_wpp_2024/` | UN WPP 2024, medium variant; Kazakhstan rows are in `data/processed/un_wpp_2024_kazakhstan_medium_1950_2101.csv` |
+| `data/raw/literature/iea_kazakhstan_2022/` | IEA, Kazakhstan 2022 Energy Sector Review |
+
+`scripts/extract_energy_balance.py` converts the English editions of the balance for 2021–2025 into `data/processed/bns_energy_balance_2021_2025.csv`. Rows are located by label because the row order and wording change between editions; labels are not harmonised across editions.
+
+**Limitations and observations.**
+
+- Legal acts were saved from zakon.uchet.kz because adilet.zan.kz cannot be downloaded automatically. Replace them with the official text before citing.
+- Not found: a standalone official table of capacity by plant type and fuel (the figures are in the KEGOC reports), a standalone approved outlook for coal and oil production, and the text of the national project on coal generation (2026).
+- The balance archives for 1999–2020 are not unpacked or parsed; the xls, doc and rar files in the `power` and `drivers` folders were not opened.
+- In the balance editions, section totals do not always equal the sum of their rows: 2021, transformation input and energy-sector own use; 2022, transformation input and transport (rows give 360,613 TJ against a total of 322,318 TJ). There are no such differences for 2023–2025.
+- Gas: primary consumption in the balance and apparent consumption in CRT 2026 match in volume (2022–2023) or are close (2024: 25,043.7 and 25,343.6 million m³), but the balance is higher in terajoules: its ratio of TJ to volume is 39.9–41.9 TJ per million m³ (the 2024 edition states a calorific value of 41.07), while the CRT uses 34.78.
+
+### First comparison of the balance with the inventory (2023 and 2024)
+
+`scripts/compare_energy_balance_crt.py` sums balance rows by 1.A category and fuel group, using the author crosswalk `data/metadata/energy_balance_crt_crosswalk.csv`, and compares them with fuel consumption in Table1.A(a) of CRT 2026. The result is `data/processed/bns_energy_balance_vs_crt_fuel_combustion_2023_2024_crt2026.csv`. Only fuels are compared; gas is also recalculated from the balance volume with the CRT conversion factor. The crosswalk has not been checked against the NID.
+
+For 2024, chemicals, pulp and paper, food, non-metallic minerals, other industry, road and rail transport, domestic navigation, the commercial sector and households agree within 5%. The following differ: power and heat plants (the balance is 16.5% lower without autoproducers, which the balance does not assign to industries), other energy industries (−28.2%), petroleum refining (+27.5%), iron and steel (+13.3%), non-ferrous metals (−7.9%), other transportation (−91.1%) and agriculture (−65.2%). Category 1.A.5 has no fuel rows in the balance. The sharp fall of fuel use in non-ferrous metals between 2023 and 2024 (68.3 and 4.6 PJ in the CRT) is also present in the balance (68.6 and 4.2 PJ). Biomass: 2.2 PJ in the balance against 44.9 PJ in the CRT.
+
+### Demand drivers and the power sector (27 November 2026)
+
+- `scripts/extract_energy_drivers.py` → `data/processed/energy_demand_drivers_kz.csv`: 37 indicators for 1990–2050 from BNS files and UN WPP 2024 (population, GDP by industry, housing stock, vehicle fleet, transport, gas networks, the 2022 household survey). Indicators stated "as of 1 January of year Y" are stored under year Y−1; the original date is kept in the `reference_date_note` column. Series with breaks: vehicle fleet (growth of about 20% in 2023 with no explanation in the source), road freight and passenger turnover (change of method in 2010), population (census revisions in 2009 and 2021).
+- `data/processed/power_sector_kz_sourced_values.csv`: 1,899 values for the electricity and heat sector, transcribed from the KEGOC annual reports for 2022–2025, the Ministry of Energy orders on the forecast balances for 2025–2031 and 2026–2032, BNS files and Government briefing notes. Each value carries its file, page or cell and the way it was checked: 1,583 were checked against the page image, 181 come from xlsx cells and 135 from the text layer only. Units and number formats are kept as in the source. Differences between sources are kept as separate rows with a note. The file was compiled by hand; there is no script for it in the repository.
+- These sources do not give: generation by fuel in absolute terms, available capacity by plant type, efficiencies and capacity factors, a retirement schedule, or a load curve.

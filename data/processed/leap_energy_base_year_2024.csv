@@ -1,0 +1,552 @@
+balance_year,leap_module,branch_group,branch,flow,model_fuel,fuel_group,value_tj,value_physical,physical_unit,source,source_rows_sheet_2
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Coke,Solid fuels,6141.159,223.031,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Electricity,Electricity,13327.765,3702.157,million kWh,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Energy coal,Solid fuels,242.569,12.871,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Gas oil,Liquid fuels,479.536,11.152,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Heat,Heat,6683.671,6683.671,TJ,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,LPG,Liquid fuels,67.395,1.433,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Lignite,Solid fuels,0.099,0.005,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Natural gas,Gaseous fuels,21095.35,513.686,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Residual fuel oil,Liquid fuels,369.613,9.029,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Chemical industry (including petrochemical),final energy use,Solid biofuels,Biomass,0.056,0.056,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",76
+2024,Demand,Industry,Construction,final energy use,Electricity,Electricity,7631.989,2119.997,million kWh,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Energy coal,Solid fuels,1135.82,60.268,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Gas oil,Liquid fuels,5479.834,127.438,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Gasoline,Liquid fuels,33.572,0.763,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Heat,Heat,1361.381,1361.381,TJ,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,LPG,Liquid fuels,406.207,8.637,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Lignite,Solid fuels,11.161,0.566,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Natural gas,Gaseous fuels,2472.868,60.216,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Residual fuel oil,Liquid fuels,895.166,21.974,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Construction,final energy use,Solid biofuels,Biomass,3.493,3.493,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",85
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Blast furnace gas,Solid fuels,7224.262,7224.262,TJ,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Charcoal,Biomass,0.341,0.011,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Coke,Solid fuels,20313.809,737.745,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Electricity,Electricity,47300.944,13139.151,million kWh,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Energy coal,Solid fuels,24683.535,1309.738,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Gas oil,Liquid fuels,1682.418,39.126,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Heat,Heat,18856.297,18856.297,TJ,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,LPG,Liquid fuels,1546.144,32.875,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Natural gas,Gaseous fuels,14541.363,354.092,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Petroleum coke,Liquid fuels,1.372,0.049,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,Ferrous metallurgy,final energy use,Residual fuel oil,Liquid fuels,3243.916,79.13,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",75
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Coke,Solid fuels,16.383,0.595,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Electricity,Electricity,7117.549,1977.097,million kWh,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Energy coal,Solid fuels,950.883,50.455,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Gas oil,Liquid fuels,1533.079,35.653,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Gasoline,Liquid fuels,14.432,0.328,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Heat,Heat,6409.012,6409.012,TJ,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,LPG,Liquid fuels,1592.611,33.863,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Lignite,Solid fuels,411.121,20.849,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Naphtha,Liquid fuels,1.82,0.041,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Natural gas,Gaseous fuels,10128.631,246.639,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Residual fuel oil,Liquid fuels,538.649,13.145,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,"Manufacture of food, beverages and tobacco products",final energy use,Solid biofuels,Biomass,231.096,231.096,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",82
+2024,Demand,Industry,Mechanical engineering,final energy use,Charcoal,Biomass,0.031,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mechanical engineering,final energy use,Electricity,Electricity,2652.7,736.861,million kWh,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mechanical engineering,final energy use,Gas oil,Liquid fuels,398.094,9.258,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mechanical engineering,final energy use,Heat,Heat,1718.452,1718.452,TJ,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mechanical engineering,final energy use,LPG,Liquid fuels,77.648,1.651,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mechanical engineering,final energy use,Natural gas,Gaseous fuels,1058.739,25.781,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mechanical engineering,final energy use,Residual fuel oil,Liquid fuels,85.274,2.081,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mechanical engineering,final energy use,Solid biofuels,Biomass,5.766,5.766,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",80
+2024,Demand,Industry,Mining industry,final energy use,Coke,Solid fuels,797.083,28.948,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Electricity,Electricity,30503.462,8473.184,million kWh,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Energy coal,Solid fuels,1561.084,82.833,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Gas oil,Liquid fuels,13200.011,306.977,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Gasoline,Liquid fuels,0.396,0.009,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Heat,Heat,6060.249,6060.249,TJ,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Jet gasoline,Liquid fuels,0.0,0.048,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Demand,Industry,Mining industry,final energy use,LPG,Liquid fuels,70.264,1.494,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Lignite,Solid fuels,454.543,23.051,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Natural gas,Gaseous fuels,7851.323,191.185,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Residual fuel oil,Liquid fuels,213.594,5.216,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Mining industry,final energy use,Solid biofuels,Biomass,0.206,0.206,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",81
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Charcoal,Biomass,0.031,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",77
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Electricity,Electricity,33659.845,9349.957,million kWh,"BNS fuel and energy balance, sheets 1 and 2",77
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Gas oil,Liquid fuels,1838.078,42.746,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",77
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Gasoline,Liquid fuels,0.044,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",77
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Heat,Heat,7008.611,7008.611,TJ,"BNS fuel and energy balance, sheets 1 and 2",77
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Jet gasoline,Liquid fuels,0.0,0.083,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Petroleum coke,Liquid fuels,2368.184,84.578,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",77
+2024,Demand,Industry,Non-ferrous metallurgy,final energy use,Solid biofuels,Biomass,3.15,3.15,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",77
+2024,Demand,Industry,Not listed in other categories,final energy use,Electricity,Electricity,741.643,206.012,million kWh,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,Energy coal,Solid fuels,119.485,6.34,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,Gas oil,Liquid fuels,0.0,,,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,Gasoline,Liquid fuels,0.308,0.007,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,Heat,Heat,372.002,372.002,TJ,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,LPG,Liquid fuels,26.996,0.574,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,Lignite,Solid fuels,2.347,0.119,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,Natural gas,Gaseous fuels,442.082,10.765,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Not listed in other categories,final energy use,Solid biofuels,Biomass,15.04,15.04,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",87
+2024,Demand,Industry,Production of non-metallic products,final energy use,Coke,Solid fuels,610.01,22.154,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,Electricity,Electricity,8578.217,2382.838,million kWh,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,Energy coal,Solid fuels,32207.676,1708.978,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,Gas oil,Liquid fuels,4642.71,107.97,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,Heat,Heat,1899.221,1899.221,TJ,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,LPG,Liquid fuels,951.719,20.236,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,Lignite,Solid fuels,44.21,2.242,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,Natural gas,Gaseous fuels,10508.087,255.879,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Production of non-metallic products,final energy use,Residual fuel oil,Liquid fuels,283.809,6.95,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",78
+2024,Demand,Industry,Pulp and paper production and printing,final energy use,Electricity,Electricity,791.986,219.996,million kWh,"BNS fuel and energy balance, sheets 1 and 2",83
+2024,Demand,Industry,Pulp and paper production and printing,final energy use,Energy coal,Solid fuels,19.581,1.039,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",83
+2024,Demand,Industry,Pulp and paper production and printing,final energy use,Gas oil,Liquid fuels,96.449,2.243,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",83
+2024,Demand,Industry,Pulp and paper production and printing,final energy use,Heat,Heat,817.072,817.072,TJ,"BNS fuel and energy balance, sheets 1 and 2",83
+2024,Demand,Industry,Pulp and paper production and printing,final energy use,LPG,Liquid fuels,41.575,0.884,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",83
+2024,Demand,Industry,Pulp and paper production and printing,final energy use,Natural gas,Gaseous fuels,1299.841,31.652,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",83
+2024,Demand,Industry,Pulp and paper production and printing,final energy use,Residual fuel oil,Liquid fuels,65.846,1.606,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",83
+2024,Demand,Industry,Textile and leather industry,final energy use,Electricity,Electricity,517.54,143.761,million kWh,"BNS fuel and energy balance, sheets 1 and 2",86
+2024,Demand,Industry,Textile and leather industry,final energy use,Gas oil,Liquid fuels,0.0,,,"BNS fuel and energy balance, sheets 1 and 2",86
+2024,Demand,Industry,Textile and leather industry,final energy use,Heat,Heat,89.434,89.434,TJ,"BNS fuel and energy balance, sheets 1 and 2",86
+2024,Demand,Industry,Transport equipment,final energy use,Electricity,Electricity,309.409,85.947,million kWh,"BNS fuel and energy balance, sheets 1 and 2",79
+2024,Demand,Industry,Transport equipment,final energy use,Energy coal,Solid fuels,90.594,4.807,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",79
+2024,Demand,Industry,Transport equipment,final energy use,Gas oil,Liquid fuels,130.505,3.035,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",79
+2024,Demand,Industry,Transport equipment,final energy use,Heat,Heat,273.088,273.088,TJ,"BNS fuel and energy balance, sheets 1 and 2",79
+2024,Demand,Industry,Transport equipment,final energy use,LPG,Liquid fuels,0.329,0.007,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",79
+2024,Demand,Industry,Transport equipment,final energy use,Lignite,Solid fuels,8.558,0.434,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",79
+2024,Demand,Industry,Transport equipment,final energy use,Natural gas,Gaseous fuels,509.555,12.408,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",79
+2024,Demand,Industry,Woodworking industry,final energy use,Electricity,Electricity,67.147,18.652,million kWh,"BNS fuel and energy balance, sheets 1 and 2",84
+2024,Demand,Industry,Woodworking industry,final energy use,Gas oil,Liquid fuels,49.364,1.148,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",84
+2024,Demand,Industry,Woodworking industry,final energy use,Heat,Heat,19.63,19.63,TJ,"BNS fuel and energy balance, sheets 1 and 2",84
+2024,Demand,Industry,Woodworking industry,final energy use,Solid biofuels,Biomass,28.346,28.346,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",84
+2024,Demand,Non-energy use,In other sectors,non-energy use,Bitumen,Liquid fuels,10523.345,251.034,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",108
+2024,Demand,Non-energy use,In other sectors,non-energy use,Gasoline,Liquid fuels,282.26,6.415,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",108
+2024,Demand,Non-energy use,In other sectors,non-energy use,Jet gasoline,Liquid fuels,0.0,0.096,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Demand,Non-energy use,In other sectors,non-energy use,Kerosene,Liquid fuels,4.532,0.103,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",108
+2024,Demand,Non-energy use,In other sectors,non-energy use,Lubricants,Liquid fuels,4148.866,104.311,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",108
+2024,Demand,Non-energy use,In other sectors,non-energy use,Paraffin waxes,Liquid fuels,2.774,0.069,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",108
+2024,Demand,Non-energy use,In other sectors,non-energy use,Solid biofuels,Biomass,6.365,6.365,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",108
+2024,Demand,Non-energy use,In other sectors,non-energy use,White spirit,Liquid fuels,79.134,1.815,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",108
+2024,Demand,Non-energy use,In the agricultural sector,non-energy use,Gasoline,Liquid fuels,3.08,0.07,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",107
+2024,Demand,Non-energy use,In the agricultural sector,non-energy use,Kerosene,Liquid fuels,1.276,0.029,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",107
+2024,Demand,Non-energy use,In the agricultural sector,non-energy use,Lubricants,Liquid fuels,3.381,0.085,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",107
+2024,Demand,Non-energy use,In the agricultural sector,non-energy use,White spirit,Liquid fuels,0.131,0.003,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",107
+2024,Demand,Non-energy use,In the energy sector,non-energy use,Bitumen,Liquid fuels,1069.421,25.511,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",103
+2024,Demand,Non-energy use,In the energy sector,non-energy use,Coke,Solid fuels,0.055,0.002,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",103
+2024,Demand,Non-energy use,In the energy sector,non-energy use,Gasoline,Liquid fuels,8.096,0.184,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",103
+2024,Demand,Non-energy use,In the energy sector,non-energy use,Jet kerosene,Liquid fuels,120.436,2.768,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",103
+2024,Demand,Non-energy use,In the energy sector,non-energy use,Kerosene,Liquid fuels,14.036,0.319,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",103
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Bitumen,Liquid fuels,31905.438,761.103,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Gasoline,Liquid fuels,18.524,0.421,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Jet gasoline,Liquid fuels,0.0,0.074,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Jet kerosene,Liquid fuels,6.962,0.16,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Kerosene,Liquid fuels,31.152,0.708,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Lubricants,Liquid fuels,728.66,18.32,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Natural gas,Gaseous fuels,9984.159,243.121,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Paraffin waxes,Liquid fuels,0.026,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Refinery feedstocks,Liquid fuels,1.382,,,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,Solid biofuels,Biomass,49.021,49.021,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the industrial sector,non-energy use,White spirit,Liquid fuels,6.496,0.149,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",105
+2024,Demand,Non-energy use,In the transformation sector,non-energy use,Coal tar,Solid fuels,2284.731,62.363,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",102
+2024,Demand,Non-energy use,In the transport sector,non-energy use,Bitumen,Liquid fuels,478.349,11.411,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",104
+2024,Demand,Non-energy use,In the transport sector,non-energy use,Kerosene,Liquid fuels,16.5,0.375,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",104
+2024,Demand,Non-energy use,In the transport sector,non-energy use,Lubricants,Liquid fuels,2013.241,50.617,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",104
+2024,Demand,Non-energy use,In the transport sector,non-energy use,White spirit,Liquid fuels,0.044,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",104
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Electricity,Electricity,5299.9,1472.204,million kWh,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Energy coal,Solid fuels,4825.8,256.063,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Gas oil,Liquid fuels,13189.1,306.724,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Heat,Heat,2934.6,2934.593,TJ,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,LPG,Liquid fuels,845.8,17.983,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Lignite,Solid fuels,196.8,9.98,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Natural gas,Gaseous fuels,5911.5,143.949,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Residual fuel oil,Liquid fuels,12.4,0.306,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Agriculture/forestry,final energy use,Solid biofuels,Biomass,172.5,172.518,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",98
+2024,Demand,Other sectors,Commercial and government services,final energy use,Charcoal,Biomass,52.2,1.683,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Electricity,Electricity,67118.0,18643.898,million kWh,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Energy coal,Solid fuels,3343.7,177.421,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Gas oil,Liquid fuels,3771.7,87.714,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Gasoline,Liquid fuels,2507.5,56.989,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Heat,Heat,63597.0,63596.976,TJ,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,LPG,Liquid fuels,6604.1,140.42,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Lignite,Solid fuels,13613.1,690.354,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Natural gas,Gaseous fuels,45291.4,1102.877,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Residual fuel oil,Liquid fuels,2948.3,72.322,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Commercial and government services,final energy use,Solid biofuels,Biomass,118.7,118.685,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",96
+2024,Demand,Other sectors,Fishing,final energy use,Electricity,Electricity,68.6,19.068,million kWh,"BNS fuel and energy balance, sheets 1 and 2",99
+2024,Demand,Other sectors,Fishing,final energy use,Energy coal,Solid fuels,0.8,0.041,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",99
+2024,Demand,Other sectors,Fishing,final energy use,Heat,Heat,0.2,0.159,TJ,"BNS fuel and energy balance, sheets 1 and 2",99
+2024,Demand,Other sectors,Fishing,final energy use,Lignite,Solid fuels,0.4,0.021,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",99
+2024,Demand,Other sectors,Fishing,final energy use,Natural gas,Gaseous fuels,8.6,0.209,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",99
+2024,Demand,Other sectors,Housing sector,final energy use,Charcoal,Biomass,139.2,4.49,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Electricity,Electricity,59783.5,16606.531,million kWh,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Energy coal,Solid fuels,96597.9,5125.599,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Gas oil,Liquid fuels,19895.6,462.689,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Heat,Heat,197205.8,197205.841,TJ,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,LPG,Liquid fuels,34347.5,730.316,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Lignite,Solid fuels,18874.0,957.146,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Natural gas,Gaseous fuels,255284.8,6216.358,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Residual fuel oil,Liquid fuels,1.0,0.024,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Housing sector,final energy use,Solid biofuels,Biomass,543.4,543.43,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",97
+2024,Demand,Other sectors,Not listed in other categories,final energy use,Lignite,Solid fuels,0.0,,,"BNS fuel and energy balance, sheets 1 and 2",100
+2024,Demand,Transport,Inland waterway transport,final energy use,Gas oil,Liquid fuels,889.4,20.683,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",92
+2024,Demand,Transport,Inland waterway transport,final energy use,LPG,Liquid fuels,0.0,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",92
+2024,Demand,Transport,Internal air transportation,final energy use,Aviation gasoline,Liquid fuels,643.1,14.751,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",89
+2024,Demand,Transport,Internal air transportation,final energy use,Jet gasoline,Liquid fuels,0.0,0.002,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Demand,Transport,Internal air transportation,final energy use,Jet kerosene,Liquid fuels,16479.9,378.762,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",89
+2024,Demand,Transport,Other consumption (transport),final energy use,Electricity,Electricity,1.2,0.327,million kWh,"BNS fuel and energy balance, sheets 1 and 2",94
+2024,Demand,Transport,Other consumption (transport),final energy use,Gas oil,Liquid fuels,0.0,,,"BNS fuel and energy balance, sheets 1 and 2",94
+2024,Demand,Transport,Pipeline transport,final energy use,Crude oil,Liquid fuels,47.8,1.197,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",93
+2024,Demand,Transport,Pipeline transport,final energy use,Electricity,Electricity,2676.3,743.424,million kWh,"BNS fuel and energy balance, sheets 1 and 2",93
+2024,Demand,Transport,Pipeline transport,final energy use,Gas oil,Liquid fuels,196.0,4.559,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",93
+2024,Demand,Transport,Pipeline transport,final energy use,LPG,Liquid fuels,0.3,0.007,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",93
+2024,Demand,Transport,Pipeline transport,final energy use,Natural gas,Gaseous fuels,2390.9,58.221,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",93
+2024,Demand,Transport,Railway transport,final energy use,Electricity,Electricity,18161.7,5044.923,million kWh,"BNS fuel and energy balance, sheets 1 and 2",91
+2024,Demand,Transport,Railway transport,final energy use,Energy coal,Solid fuels,591.8,31.399,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",91
+2024,Demand,Transport,Railway transport,final energy use,Gas oil,Liquid fuels,62590.9,1455.603,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",91
+2024,Demand,Transport,Railway transport,final energy use,Lignite,Solid fuels,0.0,,,"BNS fuel and energy balance, sheets 1 and 2",91
+2024,Demand,Transport,Road transport,final energy use,Diesel,Liquid fuels,106329.5,2465.407,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",90
+2024,Demand,Transport,Road transport,final energy use,Electricity,Electricity,149.5,41.535,million kWh,"BNS fuel and energy balance, sheets 1 and 2",90
+2024,Demand,Transport,Road transport,final energy use,Gasoline,Liquid fuels,232786.6,5290.604,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",90
+2024,Demand,Transport,Road transport,final energy use,LPG,Liquid fuels,16406.6,348.846,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",90
+2024,Demand,Transport,Road transport,final energy use,Natural gas,Gaseous fuels,5615.8,136.749,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",90
+2024,Resources,Exports,,exports,Additives,Liquid fuels,-37.428,-0.894,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Bioethanol,Biomass,208.926,7.738,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Bitumen,Liquid fuels,-1687.867,-40.264,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Charcoal,Biomass,-0.372,-0.012,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Coal tar,Solid fuels,-2420.211,-66.061,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Coke,Solid fuels,-355.615,-12.915,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Coking coal,Solid fuels,-20472.27,-725.324,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Crude oil,Liquid fuels,-2825380.466,-70769.859,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Diesel,Liquid fuels,-3.45,-0.08,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Electricity,Electricity,-8822.232,-2450.62,million kWh,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Energy coal,Solid fuels,-505903.282,-26843.836,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Gas oil,Liquid fuels,-2588.428,-60.196,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Gasoline,Liquid fuels,-1640.276,-37.279,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Jet kerosene,Liquid fuels,-454.68,-10.45,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Kerosene,Liquid fuels,-147.884,-3.361,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,LPG,Liquid fuels,-40364.638,-858.256,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Lignite,Solid fuels,-32820.797,-1664.425,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Lubricants,Liquid fuels,-950.599,-23.9,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Naphtha,Liquid fuels,1.82,,,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Natural gas,Gaseous fuels,-264911.188,-6450.766,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Other oil products,Liquid fuels,-5772.559,-144.314,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Paraffin waxes,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Petroleum coke,Liquid fuels,-12253.724,-437.633,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Refinery feedstocks,Liquid fuels,-111.322,,,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Residual fuel oil,Liquid fuels,-75940.345,-1866.035,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,Solid biofuels,Biomass,-6.147,-6.147,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Exports,,exports,White spirit,Liquid fuels,-0.087,-0.002,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",10
+2024,Resources,Imports,,imports,Additives,Liquid fuels,549.994,13.137,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Aviation gasoline,Liquid fuels,53.192,1.22,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Bioethanol,Biomass,10.899,0.404,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Bitumen,Liquid fuels,17121.302,408.428,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Charcoal,Biomass,150.877,4.867,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Coal tar,Solid fuels,0.073,0.002,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Coke,Solid fuels,17470.517,634.484,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Coking coal,Solid fuels,17983.446,637.146,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Diesel,Liquid fuels,2945.336,68.292,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Electricity,Electricity,17416.033,4837.787,million kWh,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Energy coal,Solid fuels,1296.786,68.809,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Gas oil,Liquid fuels,67.897,1.579,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Gasoline,Liquid fuels,946.748,21.517,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Jet gasoline,Liquid fuels,0.0,0.621,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Resources,Imports,,imports,Jet kerosene,Liquid fuels,7761.14,178.376,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Kerosene,Liquid fuels,0.748,0.017,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,LPG,Liquid fuels,55.685,1.184,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Lignite,Solid fuels,53.478,2.712,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Lubricants,Liquid fuels,5967.174,150.027,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Naphtha,Liquid fuels,0.0,0.041,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Resources,Imports,,imports,Natural gas,Gaseous fuels,182111.016,4434.526,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Other oil products,Liquid fuels,85.398,2.135,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Paraffin waxes,Liquid fuels,2.975,0.074,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Petroleum coke,Liquid fuels,3546.452,126.659,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Refinery feedstocks,Liquid fuels,11787.749,,,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Residual fuel oil,Liquid fuels,6.874,0.169,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,Solid biofuels,Biomass,12.043,12.043,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Imports,,imports,White spirit,Liquid fuels,217.433,4.987,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",9
+2024,Resources,Inter-product transfers,,inter-product transfers,Gas oil,Liquid fuels,77.4,1.8,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",16
+2024,Resources,Inter-product transfers,,inter-product transfers,LPG,Liquid fuels,100637.404,2139.81,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",16
+2024,Resources,Inter-product transfers,,inter-product transfers,Natural gas liquids,Liquid fuels,98431.26,2139.81,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",16
+2024,Resources,Inter-product transfers,,inter-product transfers,Refinery feedstocks,Liquid fuels,5129.799,,,"BNS fuel and energy balance, sheets 1 and 2",16
+2024,Resources,Inter-product transfers,,inter-product transfers,Residual fuel oil,Liquid fuels,0.723,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",16
+2024,Resources,International bunkers,,international bunkers,Aviation gasoline,Liquid fuels,0.0,,,"BNS fuel and energy balance, sheets 1 and 2",11
+2024,Resources,International bunkers,,international bunkers,Gas oil,Liquid fuels,-6.235,-0.145,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",11
+2024,Resources,International bunkers,,international bunkers,Jet kerosene,Liquid fuels,-19511.189,-448.43,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",11
+2024,Resources,International bunkers,,international bunkers,Lubricants,Liquid fuels,-0.398,-0.01,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",11
+2024,Resources,Production,,production,Additives,Liquid fuels,1715.25,40.97,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Biogas,Renewables,6.538,1.816,million kWh,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Coking coal,Solid fuels,116786.583,4137.7,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Crude oil,Liquid fuels,3500622.511,87683.257,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Energy coal,Solid fuels,1834729.241,97352.938,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Hydro,Renewables,40625.975,11284.993,million kWh,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Lignite,Solid fuels,83699.997,4244.637,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Natural gas,Gaseous fuels,1201776.301,29264.063,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Solar,Renewables,6805.354,1890.376,million kWh,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Solid biofuels,Biomass,2127.565,2127.565,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Production,,production,Wind,Renewables,16036.243,4454.512,million kWh,"BNS fuel and energy balance, sheets 1 and 2",8
+2024,Resources,Stock change,,stock change,Additives,Liquid fuels,132.297,3.16,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Aviation gasoline,Liquid fuels,-1.657,-0.038,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Bioethanol,Biomass,-11.151,-0.413,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Biogas,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Bitumen,Liquid fuels,4319.101,103.032,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Blast furnace gas,Solid fuels,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Charcoal,Biomass,-62.372,-2.012,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Coal tar,Solid fuels,-378.853,-10.341,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Coke,Solid fuels,-1680.984,-201.283,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Coke oven gas,Solid fuels,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Coking coal,Solid fuels,1607.978,56.97,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Crude oil,Liquid fuels,-11682.215,-292.615,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Diesel,Liquid fuels,-1955.622,-45.344,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Electricity,Electricity,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Energy coal,Solid fuels,-35555.056,-1886.594,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Gas oil,Liquid fuels,4099.835,95.345,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Gasoline,Liquid fuels,-5355.812,-121.723,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Heat,Heat,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Hydro,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Jet gasoline,Liquid fuels,0.0,-0.314,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Jet kerosene,Liquid fuels,-2611.688,-60.025,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Kerosene,Liquid fuels,180.312,4.098,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,LPG,Liquid fuels,-5322.639,-113.173,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Lignite,Solid fuels,-7141.887,-794.56,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Lubricants,Liquid fuels,628.389,15.799,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Naphtha,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Natural gas,Gaseous fuels,-69209.137,-2204.172,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Natural gas liquids,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Other oil products,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Paraffin waxes,Liquid fuels,-0.121,-0.003,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Petroleum coke,Liquid fuels,-546.644,-19.523,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Refinery feedstocks,Liquid fuels,-1965.567,,,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Refinery gas,Liquid fuels,0.0,0.0,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Residual fuel oil,Liquid fuels,-5308.595,-130.505,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Solar,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Solid biofuels,Biomass,60.769,60.769,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,White spirit,Liquid fuels,-169.342,-3.884,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Stock change,,stock change,Wind,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",14
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Additives,Liquid fuels,2360.112,56.373,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Aviation gasoline,Liquid fuels,51.535,1.182,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Bioethanol,Biomass,208.674,7.729,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Biogas,Renewables,6.538,1.816,million kWh,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Bitumen,Liquid fuels,19752.536,471.196,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Blast furnace gas,Solid fuels,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Charcoal,Biomass,88.133,2.843,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Coal tar,Solid fuels,-2798.99,-76.4,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Coke,Solid fuels,15433.918,420.286,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Coke oven gas,Solid fuels,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Coking coal,Solid fuels,115905.737,4106.492,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Crude oil,Liquid fuels,663559.83,16620.783,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Diesel,Liquid fuels,986.264,22.868,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Electricity,Electricity,8593.801,2387.167,million kWh,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Energy coal,Solid fuels,1294567.688,68691.317,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Gas oil,Liquid fuels,1573.069,36.583,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Gasoline,Liquid fuels,-6049.34,-137.485,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Heat,Heat,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Hydro,Renewables,40625.975,11284.993,million kWh,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Jet gasoline,Liquid fuels,0.0,0.307,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Jet kerosene,Liquid fuels,-14816.417,-340.529,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Kerosene,Liquid fuels,33.176,0.754,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,LPG,Liquid fuels,-45631.593,-970.245,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Lignite,Solid fuels,43790.792,1788.364,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Lubricants,Liquid fuels,5644.567,141.916,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Naphtha,Liquid fuels,1.82,0.041,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Natural gas,Gaseous fuels,1049766.992,25043.651,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Natural gas liquids,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Other oil products,Liquid fuels,-5687.161,-142.179,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Paraffin waxes,Liquid fuels,2.854,0.071,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Petroleum coke,Liquid fuels,-9253.916,-330.497,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Refinery feedstocks,Liquid fuels,9710.861,,,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Refinery gas,Liquid fuels,0.0,0.0,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Residual fuel oil,Liquid fuels,-81242.065,-1996.371,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Solar,Renewables,6805.354,1890.376,million kWh,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Solid biofuels,Biomass,2194.23,2194.23,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,White spirit,Liquid fuels,48.004,1.101,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Resources,Total primary energy consumption,,total primary energy consumption,Wind,Renewables,16036.243,4454.512,million kWh,"BNS fuel and energy balance, sheets 1 and 2",15
+2024,Statistical difference,,,statistical difference,Additives,Liquid fuels,-12.1,-0.29,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Aviation gasoline,Liquid fuels,-20.1,-0.462,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Bioethanol,Biomass,208.7,7.729,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Biogas,Renewables,2.2,0.604,million kWh,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Bitumen,Liquid fuels,-43976.6,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Blast furnace gas,Solid fuels,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Charcoal,Biomass,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Coal tar,Solid fuels,-1948.2,9.187,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Coke,Solid fuels,661.7,-116.199,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Coke oven gas,Solid fuels,0.0,0.0,TJ,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Coking coal,Solid fuels,-7260.4,-257.232,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Crude oil,Liquid fuels,-47032.0,-1178.054,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Diesel,Liquid fuels,-1053.4,-24.424,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Electricity,Electricity,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Energy coal,Solid fuels,-38852.3,-2061.551,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Gas oil,Liquid fuels,-7434.3,-171.09,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Gasoline,Liquid fuels,-3847.4,-80.352,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Heat,Heat,0.2,0.193,TJ,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Hydro,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Jet gasoline,Liquid fuels,0.0,0.004,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Statistical difference,,,statistical difference,Jet kerosene,Liquid fuels,790.3,21.091,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Kerosene,Liquid fuels,-67.5,-0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,LPG,Liquid fuels,3818.212,81.185,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Lignite,Solid fuels,2097.4,-326.014,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Lubricants,Liquid fuels,-6802.2,2.312,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Naphtha,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Natural gas,Gaseous fuels,-59303.4,-1719.84,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Natural gas liquids,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Other oil products,Liquid fuels,-2248.2,-56.204,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Paraffin waxes,Liquid fuels,-2.7,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Petroleum coke,Liquid fuels,42.1,1.504,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Refinery feedstocks,Liquid fuels,-4170.1,,,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Refinery gas,Liquid fuels,0.0,0.0,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Residual fuel oil,Liquid fuels,-22210.7,-546.043,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Solar,Renewables,0.0,-0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Solid biofuels,Biomass,-55.4,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,White spirit,Liquid fuels,-46.0,0.913,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Statistical difference,,,statistical difference,Wind,Renewables,0.0,-0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",17
+2024,Transformation,Blast furnaces,,input,Coke,Solid fuels,60989.0,2214.963,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",27
+2024,Transformation,Blast furnaces,,input,Residual fuel oil,Liquid fuels,4794.1,116.929,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",27
+2024,Transformation,Blast furnaces,,output,Blast furnace gas,Solid fuels,17414.2,17414.206,TJ,"BNS fuel and energy balance, sheets 1 and 2",43
+2024,Transformation,Blast furnaces,,own use,Blast furnace gas,Solid fuels,8071.72,8071.72,TJ,"BNS fuel and energy balance, sheets 1 and 2",61
+2024,Transformation,Blast furnaces,,own use,Electricity,Electricity,617.476,171.521,million kWh,"BNS fuel and energy balance, sheets 1 and 2",61
+2024,Transformation,Blast furnaces,,own use,Heat,Heat,1451.982,1451.982,TJ,"BNS fuel and energy balance, sheets 1 and 2",61
+2024,Transformation,Charcoal production,,input,Solid biofuels,Biomass,159.2,159.213,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",33
+2024,Transformation,Charcoal production,,output,Charcoal,Biomass,103.6,3.343,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",49
+2024,Transformation,Coal mines,,own use,Coal tar,Solid fuels,3.151,0.086,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coal mines,,own use,Electricity,Electricity,2516.432,699.009,million kWh,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coal mines,,own use,Energy coal,Solid fuels,3597.713,190.899,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coal mines,,own use,Gas oil,Liquid fuels,1929.152,44.864,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coal mines,,own use,Heat,Heat,952.649,952.649,TJ,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coal mines,,own use,Kerosene,Liquid fuels,0.66,0.015,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coal mines,,own use,LPG,Liquid fuels,0.847,0.018,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coal mines,,own use,Lignite,Solid fuels,4266.087,216.344,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",52
+2024,Transformation,Coke ovens,,input,Coking coal,Solid fuels,123166.1,4363.724,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",26
+2024,Transformation,Coke ovens,,output,Coal tar,Solid fuels,5496.4,150.028,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",42
+2024,Transformation,Coke ovens,,output,Coke,Solid fuels,74174.3,2693.819,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",42
+2024,Transformation,Coke ovens,,output,Coke oven gas,Solid fuels,14270.4,14270.423,TJ,"BNS fuel and energy balance, sheets 1 and 2",42
+2024,Transformation,Coke ovens,,own use,Coke oven gas,Solid fuels,14207.831,14207.831,TJ,"BNS fuel and energy balance, sheets 1 and 2",60
+2024,Transformation,Coke ovens,,own use,Electricity,Electricity,103.655,28.793,million kWh,"BNS fuel and energy balance, sheets 1 and 2",60
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,input,Energy coal,Solid fuels,1029561.3,54629.761,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",22
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,input,Gas oil,Liquid fuels,53.8,1.25,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",22
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,input,LPG,Liquid fuels,0.5,0.011,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",22
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,input,Natural gas,Gaseous fuels,231506.7,5637.345,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",22
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,input,Residual fuel oil,Liquid fuels,4631.0,112.952,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",22
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,output,Electricity,Electricity,296385.8,82329.393,million kWh,"BNS fuel and energy balance, sheets 1 and 2",38
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,output,Heat,Heat,214162.6,214162.605,TJ,"BNS fuel and energy balance, sheets 1 and 2",38
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,own use,Electricity,Electricity,31741.769,8817.158,million kWh,"BNS fuel and energy balance, sheets 1 and 2",56
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,own use,Energy coal,Solid fuels,219.633,11.654,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",56
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,own use,Gasoline,Liquid fuels,0.264,0.006,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",56
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,own use,Heat,Heat,11931.897,11931.897,TJ,"BNS fuel and energy balance, sheets 1 and 2",56
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,own use,LPG,Liquid fuels,170.205,3.619,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",56
+2024,Transformation,Combined Heat and Power Plants (CHPP) (main activity),,own use,Lubricants,Liquid fuels,1.909,0.048,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",56
+2024,Transformation,Combined Heat and Power Plants (CHPP) (secondary activity),,input,Energy coal,Solid fuels,50141.3,2660.555,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",23
+2024,Transformation,Combined Heat and Power Plants (CHPP) (secondary activity),,input,Natural gas,Gaseous fuels,6563.5,159.825,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",23
+2024,Transformation,Combined Heat and Power Plants (CHPP) (secondary activity),,input,Residual fuel oil,Liquid fuels,2819.2,68.797,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",23
+2024,Transformation,Combined Heat and Power Plants (CHPP) (secondary activity),,output,Electricity,Electricity,10381.0,2883.623,million kWh,"BNS fuel and energy balance, sheets 1 and 2",39
+2024,Transformation,Combined Heat and Power Plants (CHPP) (secondary activity),,output,Heat,Heat,32514.7,32514.743,TJ,"BNS fuel and energy balance, sheets 1 and 2",39
+2024,Transformation,Electricity plants (TPP) (main activity),,input,Gas oil,Liquid fuels,0.1,0.002,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",20
+2024,Transformation,Electricity plants (TPP) (main activity),,input,Hydro,Renewables,29011.5,8058.754,million kWh,"BNS fuel and energy balance, sheets 1 and 2",20
+2024,Transformation,Electricity plants (TPP) (main activity),,input,Natural gas,Gaseous fuels,97301.7,2369.363,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",20
+2024,Transformation,Electricity plants (TPP) (main activity),,input,Residual fuel oil,Liquid fuels,66.8,1.629,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",20
+2024,Transformation,Electricity plants (TPP) (main activity),,input,Solar,Renewables,6759.3,1877.592,million kWh,"BNS fuel and energy balance, sheets 1 and 2",20
+2024,Transformation,Electricity plants (TPP) (main activity),,input,Wind,Renewables,15991.8,4442.162,million kWh,"BNS fuel and energy balance, sheets 1 and 2",20
+2024,Transformation,Electricity plants (TPP) (main activity),,output,Electricity,Electricity,80887.0,22468.606,million kWh,"BNS fuel and energy balance, sheets 1 and 2",36
+2024,Transformation,Electricity plants (TPP) (main activity),,own use,Electricity,Electricity,6830.518,1897.366,million kWh,"BNS fuel and energy balance, sheets 1 and 2",54
+2024,Transformation,Electricity plants (TPP) (main activity),,own use,Gasoline,Liquid fuels,376.596,8.559,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",54
+2024,Transformation,Electricity plants (TPP) (main activity),,own use,LPG,Liquid fuels,0.47,0.01,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",54
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Biogas,Renewables,4.4,1.212,million kWh,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Energy coal,Solid fuels,528.9,28.065,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Gas oil,Liquid fuels,946.8,22.018,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Hydro,Renewables,11614.5,3226.239,million kWh,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,LPG,Liquid fuels,7.1,0.152,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Natural gas,Gaseous fuels,112821.4,2747.277,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Residual fuel oil,Liquid fuels,1.4,0.034,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Solar,Renewables,46.0,12.784,million kWh,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,input,Wind,Renewables,44.5,12.35,million kWh,"BNS fuel and energy balance, sheets 1 and 2",21
+2024,Transformation,Electricity plants (TPP) (secondary activity),,output,Electricity,Electricity,39725.9,11034.983,million kWh,"BNS fuel and energy balance, sheets 1 and 2",37
+2024,Transformation,Electricity plants (TPP) (secondary activity),,own use,Petroleum coke,Liquid fuels,934.276,33.367,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",55
+2024,Transformation,Gas processing enterprises,,output,LPG,Liquid fuels,100637.4,2139.81,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",46
+2024,Transformation,Gas processing enterprises,,own use,Natural gas,Gaseous fuels,53458.315,1301.746,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",64
+2024,Transformation,Heating boiler houses (main activity),,input,Energy coal,Solid fuels,57134.2,3031.607,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",24
+2024,Transformation,Heating boiler houses (main activity),,input,Gas oil,Liquid fuels,267.4,6.218,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",24
+2024,Transformation,Heating boiler houses (main activity),,input,LPG,Liquid fuels,6.7,0.142,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",24
+2024,Transformation,Heating boiler houses (main activity),,input,Lignite,Solid fuels,3689.1,187.085,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",24
+2024,Transformation,Heating boiler houses (main activity),,input,Natural gas,Gaseous fuels,43521.8,1059.784,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",24
+2024,Transformation,Heating boiler houses (main activity),,input,Residual fuel oil,Liquid fuels,4707.7,114.822,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",24
+2024,Transformation,Heating boiler houses (main activity),,input,Solid biofuels,Biomass,857.7,857.727,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",24
+2024,Transformation,Heating boiler houses (main activity),,output,Heat,Heat,70024.1,70024.13,TJ,"BNS fuel and energy balance, sheets 1 and 2",40
+2024,Transformation,Heating boiler houses (main activity),,own use,Energy coal,Solid fuels,1.753,0.093,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",58
+2024,Transformation,Heating boiler houses (main activity),,own use,Gas oil,Liquid fuels,14.921,0.347,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",58
+2024,Transformation,Heating boiler houses (main activity),,own use,Gasoline,Liquid fuels,68.816,1.564,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",58
+2024,Transformation,Heating boiler houses (main activity),,own use,Heat,Heat,5380.28,5380.28,TJ,"BNS fuel and energy balance, sheets 1 and 2",58
+2024,Transformation,Heating boiler houses (main activity),,own use,LPG,Liquid fuels,2.446,0.052,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",58
+2024,Transformation,Heating boiler houses (secondary activity),,input,Energy coal,Solid fuels,25463.1,1351.103,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",25
+2024,Transformation,Heating boiler houses (secondary activity),,input,Gas oil,Liquid fuels,752.1,17.491,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",25
+2024,Transformation,Heating boiler houses (secondary activity),,input,LPG,Liquid fuels,12317.8,261.908,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",25
+2024,Transformation,Heating boiler houses (secondary activity),,input,Natural gas,Gaseous fuels,64979.8,1582.301,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",25
+2024,Transformation,Heating boiler houses (secondary activity),,input,Residual fuel oil,Liquid fuels,4742.4,115.674,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",25
+2024,Transformation,Heating boiler houses (secondary activity),,output,Heat,Heat,79494.1,79494.15,TJ,"BNS fuel and energy balance, sheets 1 and 2",41
+2024,Transformation,Heating boiler houses (secondary activity),,own use,Crude oil,Liquid fuels,129.392,3.241,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",59
+2024,Transformation,Losses,,losses,Additives,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Aviation gasoline,Liquid fuels,1.4,0.032,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Bioethanol,Biomass,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Biogas,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Bitumen,Liquid fuels,0.0,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Blast furnace gas,Solid fuels,2118.2,2118.224,TJ,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Charcoal,Biomass,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Coal tar,Solid fuels,73.0,1.992,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Coke,Solid fuels,78.9,2.866,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Coke oven gas,Solid fuels,62.6,62.592,TJ,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Coking coal,Solid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Crude oil,Liquid fuels,6046.2,151.444,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Diesel,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Electricity,Electricity,37332.6,10370.174,million kWh,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Energy coal,Solid fuels,401.0,21.279,thous.tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Gas oil,Liquid fuels,244.5,5.687,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Gasoline,Liquid fuels,1342.1,30.502,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Heat,Heat,31573.9,31573.933,TJ,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Hydro,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Jet gasoline,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Transformation,Losses,,losses,Jet kerosene,Liquid fuels,13.4,0.308,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Kerosene,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,LPG,Liquid fuels,1311.8,27.892,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Lignite,Solid fuels,121.9,6.182,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Lubricants,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Naphtha,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Natural gas,Gaseous fuels,21214.3,516.582,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Natural gas liquids,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Other oil products,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Paraffin waxes,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Petroleum coke,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Refinery feedstocks,Liquid fuels,244.4,,,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Refinery gas,Liquid fuels,0.0,0.0,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Residual fuel oil,Liquid fuels,0.8,0.02,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Solar,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Solid biofuels,Biomass,0.1,0.118,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,White spirit,Liquid fuels,0.0,0.0,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Losses,,losses,Wind,Renewables,0.0,0.0,million kWh,"BNS fuel and energy balance, sheets 1 and 2",70
+2024,Transformation,Mining of oil and gas,,own use,Crude oil,Liquid fuels,3535.785,88.564,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Mining of oil and gas,,own use,Electricity,Electricity,40891.561,11358.767,million kWh,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Mining of oil and gas,,own use,Gas oil,Liquid fuels,1671.281,38.867,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Mining of oil and gas,,own use,Gasoline,Liquid fuels,255.64,5.81,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Mining of oil and gas,,own use,Heat,Heat,18424.869,18424.869,TJ,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Mining of oil and gas,,own use,LPG,Liquid fuels,88.183,1.875,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Mining of oil and gas,,own use,Lubricants,Liquid fuels,5.29,0.133,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Mining of oil and gas,,own use,Natural gas,Gaseous fuels,73323.679,1785.481,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",53
+2024,Transformation,Not listed above,,output,Bioethanol,Biomass,0.0,12.897,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",
+2024,Transformation,Oil refineries,,input,Additives,Liquid fuels,2372.3,56.663,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",28
+2024,Transformation,Oil refineries,,input,Crude oil,Liquid fuels,700832.7,17554.391,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",28
+2024,Transformation,Oil refineries,,input,Gas oil,Liquid fuels,58.1,1.35,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",28
+2024,Transformation,Oil refineries,,input,Natural gas liquids,Liquid fuels,98431.3,2139.81,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",28
+2024,Transformation,Oil refineries,,input,Refinery feedstocks,Liquid fuels,10945.0,,,"BNS fuel and energy balance, sheets 1 and 2",28
+2024,Transformation,Oil refineries,,input,Residual fuel oil,Liquid fuels,28.8,0.707,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",28
+2024,Transformation,Oil refineries,,output,Aviation gasoline,Liquid fuels,572.9,13.139,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Bitumen,Liquid fuels,25284.3,603.155,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Diesel,Liquid fuels,104289.8,2418.115,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Gas oil,Liquid fuels,127476.9,2964.58,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Gasoline,Liquid fuels,240267.0,5460.614,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Jet kerosene,Liquid fuels,32475.3,746.386,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Kerosene,Liquid fuels,46.9,1.066,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,LPG,Liquid fuels,126401.8,2687.628,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Lubricants,Liquid fuels,1348.8,33.911,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Other oil products,Liquid fuels,3439.0,85.975,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Petroleum coke,Liquid fuels,12599.9,449.995,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Refinery gas,Liquid fuels,44473.2,1029.31,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,Residual fuel oil,Liquid fuels,89481.2,2193.675,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,output,White spirit,Liquid fuels,77.6,1.78,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",44
+2024,Transformation,Oil refineries,,own use,Bitumen,Liquid fuels,1060.199,25.291,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Electricity,Electricity,9385.499,2607.083,million kWh,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Gas oil,Liquid fuels,483.363,11.241,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Gasoline,Liquid fuels,54.956,1.249,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Heat,Heat,11174.136,11174.136,TJ,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Jet kerosene,Liquid fuels,120.436,2.768,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Kerosene,Liquid fuels,11.924,0.271,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,LPG,Liquid fuels,60.764,1.292,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Lubricants,Liquid fuels,0.04,0.001,thousand tons,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Refinery feedstocks,Liquid fuels,2688.76,,,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Oil refineries,,own use,Refinery gas,Liquid fuels,44473.181,1029.31,million cubic meters m,"BNS fuel and energy balance, sheets 1 and 2",62
+2024,Transformation,Use of transmission and distribution networks,,own use,Electricity,Electricity,94.972,26.381,million kWh,"BNS fuel and energy balance, sheets 1 and 2",68

@@ -1,0 +1,30 @@
+balance_section,label_pattern,crt_category,comparison_line,mapping_basis,note
+transformation_input,(power|electricity) plants \(tpp\) \(main,1.A.1.a,Public electricity and heat production,author assumption,Main-activity producers; fuel input to transformation
+transformation_input,combined heat and power plants \(chpp\) \(main,1.A.1.a,Public electricity and heat production,author assumption,Main-activity producers; fuel input to transformation
+transformation_input,heating boiler houses \(main,1.A.1.a,Public electricity and heat production,author assumption,Main-activity producers; fuel input to transformation
+energy_sector_own_use,(power|electricity) plants|combined heat and power|heating boiler,1.A.1.a,Public electricity and heat production,author assumption,Own use of power and heat plants; fuel columns only
+transformation_input,\(secondary activity\),unallocated,Autoproducers (not allocated to a CRT category),author assumption,IPCC assigns autoproducers to the sector where they operate; the balance does not give that sector and the NID treatment is not yet checked
+energy_sector_own_use,oil refineries,1.A.1.b,Petroleum refining,author assumption,Own use of refineries
+energy_sector_own_use,coal mines,1.A.1.c,Manufacture of solid fuels and other energy industries,author assumption,
+energy_sector_own_use,mining of oil and gas|oil and gas extraction,1.A.1.c,Manufacture of solid fuels and other energy industries,author assumption,
+energy_sector_own_use,coke ovens,1.A.1.c,Manufacture of solid fuels and other energy industries,author assumption,
+energy_sector_own_use,gas processing,1.A.1.c,Manufacture of solid fuels and other energy industries,author assumption,
+energy_sector_own_use,blast furnaces,1.A.2.a,Iron and steel,author assumption,Own use of blast furnaces; boundary with IPPU 2.C.1 to be checked
+energy_sector_own_use,not listed above|transmission and distribution|petrochemical|briquettes|charcoal,unallocated,Other own use (not allocated to a CRT category),author assumption,
+transformation_input,coke ovens|blast furnaces|oil refineries|gas processing|petrochemical|briquettes|charcoal|not listed above,not_combustion,Transformation input other than power and heat (not fuel combustion),IPCC 2006 category definitions,Conversion of one fuel into another; carbon is accounted in the products or in IPPU
+final_energy_industry,^ferrous metallurgy,1.A.2.a,Iron and steel,category names,
+final_energy_industry,non-ferrous metallurgy,1.A.2.b,Non-ferrous metals,category names,
+final_energy_industry,chemical industry,1.A.2.c,Chemicals,category names,
+final_energy_industry,pulp and paper,1.A.2.d,"Pulp, paper and print",category names,
+final_energy_industry,food,1.A.2.e,"Food processing, beverages and tobacco",category names,
+final_energy_industry,non-metallic,1.A.2.f,Non-metallic minerals,category names,
+final_energy_industry,transport equipment|mechanical engineering|machinery|mining industry|woodworking|construction|textile|not listed,1.A.2.g,Other industry,category names,
+final_energy_transport,internal air,1.A.3.a,Domestic aviation,category names,
+final_energy_transport,road transport,1.A.3.b,Road transportation,category names,
+final_energy_transport,railway,1.A.3.c,Railways,category names,
+final_energy_transport,inland waterway,1.A.3.d,Domestic navigation,category names,
+final_energy_transport,pipeline|other consumption,1.A.3.e,Other transportation,category names,
+final_energy_other,commercial,1.A.4.a,Commercial/institutional,category names,
+final_energy_other,housing,1.A.4.b,Residential,category names,
+final_energy_other,agriculture|fishing,1.A.4.c,Agriculture/forestry/fishing,category names,
+final_energy_other,not listed,1.A.5,Other (not specified elsewhere),category names,

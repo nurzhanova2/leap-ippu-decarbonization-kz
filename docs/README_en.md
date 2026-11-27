@@ -8,6 +8,8 @@
 | [Preliminary results](preliminary_results_en.md) | verified figures and correct interpretation of comparisons |
 | [Article analysis](article_analysis_en.md) | historical trend, IPPU composition, CRF–CRT comparison and figure captions |
 | [NID/NIR methodology review](process_methodology_review_en.md) | process boundaries, activity data and BNS–UNFCCC comparability status |
+| [Structure of the energy part of the LEAP model](leap_energy_model_structure_en.md) | which branches to create in LEAP, base-year 2024 values, order of work |
+| [Energy sector: inventory methods](energy_methodology_review_en.md) | how the 2026 NID estimates fuel combustion and fugitive emissions; implications for the comparison with the BNS balance |
 | [Literature review](literature_review_en.md) | research gap, article positioning, 15 source studies and 4 studies of Kazakhstan's industry |
 | [References (BibTeX)](references.bib) | all checked references with DOI; check log in [references_check.csv](../data/metadata/references_check.csv) |
 | [Manuscript-writing status](article_writing_status_en.md) | work that can finish now and work requiring LEAP scenarios |

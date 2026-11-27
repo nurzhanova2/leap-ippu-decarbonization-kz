@@ -8,6 +8,8 @@ English version: [README_en.md](README_en.md).
 | [Предварительные результаты](preliminary_results.md) | проверенные числа и корректная интерпретация сравнений |
 | [Анализ для статьи](article_analysis.md) | историческая динамика, структура IPPU, CRF–CRT и готовые подписи рисунков |
 | [Проверка методов NID/NIR](process_methodology_review.md) | границы процессов, activity data и статус сопоставимости БНС–UNFCCC |
+| [Структура энергетической части модели LEAP](leap_energy_model_structure.md) | какие ветви создать в LEAP, значения базового 2024 г., порядок работы |
+| [Сектор «Энергетика»: методы кадастра](energy_methodology_review.md) | как NID 2026 считает сжигание топлива и утечки; что это значит для сверки с балансом БНС |
 | [Обзор литературы](literature_review.md) | research gap, позиционирование статьи, 15 исходных работ и 4 работы о промышленности Казахстана |
 | [Список литературы (BibTeX)](references.bib) | все проверенные ссылки с DOI; журнал проверки — [references_check.csv](../data/metadata/references_check.csv) |
 | [Статус написания статьи](article_writing_status.md) | что можно завершить сейчас и что требует LEAP-сценариев |

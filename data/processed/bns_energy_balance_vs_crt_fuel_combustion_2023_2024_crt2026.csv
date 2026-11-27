@@ -1,0 +1,125 @@
+year,crt_category,comparison_line,fuel_group,balance_tj_published,balance_tj_gas_at_crt_factor,crt_tj,difference_tj,difference_percent_of_crt,crt_inventory,mapping_basis
+2023,1.A.1.a,Public electricity and heat production,Solid fuels,790852.414,790852.414,1091917.7,-301065.286,-27.57,UNFCCC CRT 2026,author assumption
+2023,1.A.1.a,Public electricity and heat production,Liquid fuels,26180.203,26180.203,33067.454,-6887.25,-20.83,UNFCCC CRT 2026,author assumption
+2023,1.A.1.a,Public electricity and heat production,Gaseous fuels,394050.899,333728.186,430255.172,-96526.986,-22.43,UNFCCC CRT 2026,author assumption
+2023,1.A.1.a,Public electricity and heat production,Biomass,904.398,904.398,26507.001,-25602.603,-96.59,UNFCCC CRT 2026,author assumption
+2023,1.A.1.b,Petroleum refining,Solid fuels,0.0,0.0,60954.184,-60954.184,-100.0,UNFCCC CRT 2026,
+2023,1.A.1.b,Petroleum refining,Liquid fuels,43607.377,43607.377,35970.433,7636.945,21.23,UNFCCC CRT 2026,author assumption
+2023,1.A.1.c,Manufacture of solid fuels and other energy industries,Solid fuels,24570.593,24570.593,93645.263,-69074.669,-73.76,UNFCCC CRT 2026,author assumption
+2023,1.A.1.c,Manufacture of solid fuels and other energy industries,Liquid fuels,37704.27,37704.27,37236.826,467.444,1.26,UNFCCC CRT 2026,author assumption
+2023,1.A.1.c,Manufacture of solid fuels and other energy industries,Gaseous fuels,75130.61,63629.349,63629.349,0.0,0.0,UNFCCC CRT 2026,author assumption
+2023,1.A.2.a,Iron and steel,Solid fuels,54929.022,54929.022,53174.672,1754.35,3.3,UNFCCC CRT 2026,category names
+2023,1.A.2.a,Iron and steel,Liquid fuels,8726.001,8726.001,8856.493,-130.492,-1.47,UNFCCC CRT 2026,category names
+2023,1.A.2.a,Iron and steel,Gaseous fuels,12119.706,10264.378,4831.255,5433.123,112.46,UNFCCC CRT 2026,category names
+2023,1.A.2.b,Non-ferrous metals,Solid fuels,61397.122,61397.122,60954.184,442.938,0.73,UNFCCC CRT 2026,category names
+2023,1.A.2.b,Non-ferrous metals,Liquid fuels,7007.431,7007.431,7107.528,-100.096,-1.41,UNFCCC CRT 2026,category names
+2023,1.A.2.b,Non-ferrous metals,Gaseous fuels,241.431,204.472,204.472,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.2.b,Non-ferrous metals,Biomass,0.939,0.939,27.521,-26.582,-96.59,UNFCCC CRT 2026,category names
+2023,1.A.2.c,Chemicals,Solid fuels,6555.483,6555.483,6704.572,-149.089,-2.22,UNFCCC CRT 2026,category names
+2023,1.A.2.c,Chemicals,Liquid fuels,1164.835,1164.835,1040.361,124.474,11.96,UNFCCC CRT 2026,category names
+2023,1.A.2.c,Chemicals,Gaseous fuels,22225.668,18823.284,10943.005,7880.278,72.01,UNFCCC CRT 2026,category names
+2023,1.A.2.c,Chemicals,Biomass,9.156,9.156,268.353,-259.197,-96.59,UNFCCC CRT 2026,category names
+2023,1.A.2.d,"Pulp, paper and print",Solid fuels,15.058,15.058,15.101,-0.043,-0.28,UNFCCC CRT 2026,category names
+2023,1.A.2.d,"Pulp, paper and print",Liquid fuels,176.629,176.629,175.492,1.137,0.65,UNFCCC CRT 2026,category names
+2023,1.A.2.d,"Pulp, paper and print",Gaseous fuels,1082.639,916.905,916.905,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.2.e,"Food processing, beverages and tobacco",Solid fuels,1488.425,1488.425,1355.665,132.76,9.79,UNFCCC CRT 2026,category names
+2023,1.A.2.e,"Food processing, beverages and tobacco",Liquid fuels,2868.539,2868.539,2817.615,50.924,1.81,UNFCCC CRT 2026,category names
+2023,1.A.2.e,"Food processing, beverages and tobacco",Gaseous fuels,5519.437,4674.502,4674.502,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.2.f,Non-metallic minerals,Solid fuels,31251.333,31251.333,31308.546,-57.213,-0.18,UNFCCC CRT 2026,category names
+2023,1.A.2.f,Non-metallic minerals,Liquid fuels,5493.752,5493.752,5151.528,342.225,6.64,UNFCCC CRT 2026,category names
+2023,1.A.2.f,Non-metallic minerals,Gaseous fuels,8802.549,7455.023,7455.023,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.2.g,Other,Solid fuels,20686.586,20686.586,20585.769,100.817,0.49,UNFCCC CRT 2026,category names
+2023,1.A.2.g,Other,Liquid fuels,27484.581,27484.581,26003.083,1481.497,5.7,UNFCCC CRT 2026,category names
+2023,1.A.2.g,Other,Gaseous fuels,11505.76,9744.417,9744.417,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.2.g,Other,Biomass,30.902,30.902,1097.957,-1067.055,-97.19,UNFCCC CRT 2026,category names
+2023,1.A.3.a,Domestic aviation,Liquid fuels,15670.574,15670.574,15768.412,-97.838,-0.62,UNFCCC CRT 2026,category names
+2023,1.A.3.b,Road transportation,Liquid fuels,341828.796,341828.796,319116.706,22712.09,7.12,UNFCCC CRT 2026,category names
+2023,1.A.3.b,Road transportation,Gaseous fuels,230.302,195.046,0.0,195.046,,UNFCCC CRT 2026,category names
+2023,1.A.3.c,Railways,Solid fuels,482.349,482.349,0.0,482.349,,UNFCCC CRT 2026,category names
+2023,1.A.3.c,Railways,Liquid fuels,48985.299,48985.299,49008.384,-23.085,-0.05,UNFCCC CRT 2026,category names
+2023,1.A.3.d,Domestic Navigation,Liquid fuels,406.866,406.866,321.978,84.888,26.36,UNFCCC CRT 2026,category names
+2023,1.A.3.e,Other transportation,Liquid fuels,262.4,262.4,6945.382,-6682.983,-96.22,UNFCCC CRT 2026,category names
+2023,1.A.3.e,Other transportation,Gaseous fuels,2068.115,1751.521,17529.12,-15777.599,-90.01,UNFCCC CRT 2026,category names
+2023,1.A.4.a,Commercial/institutional,Solid fuels,31930.655,31930.655,23497.81,8432.845,35.89,UNFCCC CRT 2026,category names
+2023,1.A.4.a,Commercial/institutional,Liquid fuels,57454.922,57454.922,56510.088,944.834,1.67,UNFCCC CRT 2026,category names
+2023,1.A.4.a,Commercial/institutional,Gaseous fuels,22755.099,19271.668,19271.668,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.4.a,Commercial/institutional,Biomass,518.524,518.524,11533.326,-11014.802,-95.5,UNFCCC CRT 2026,category names
+2023,1.A.4.b,Residential,Solid fuels,146945.266,146945.266,144435.486,2509.78,1.74,UNFCCC CRT 2026,category names
+2023,1.A.4.b,Residential,Liquid fuels,29509.203,29509.203,28744.39,764.813,2.66,UNFCCC CRT 2026,category names
+2023,1.A.4.b,Residential,Gaseous fuels,213216.808,180576.821,180576.821,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.4.b,Residential,Biomass,148.435,148.435,1057.06,-908.625,-85.96,UNFCCC CRT 2026,category names
+2023,1.A.4.c,Agriculture/forestry/fishing,Solid fuels,5151.339,5151.339,5036.443,114.896,2.28,UNFCCC CRT 2026,category names
+2023,1.A.4.c,Agriculture/forestry/fishing,Liquid fuels,17108.556,17108.556,57826.37,-40717.814,-70.41,UNFCCC CRT 2026,category names
+2023,1.A.4.c,Agriculture/forestry/fishing,Gaseous fuels,2410.652,2041.621,2041.621,0.0,0.0,UNFCCC CRT 2026,category names
+2023,1.A.4.c,Agriculture/forestry/fishing,Biomass,95.061,95.061,2786.23,-2691.169,-96.59,UNFCCC CRT 2026,category names
+2023,1.A.5,Other (Not specified elsewhere),Solid fuels,0.0,0.0,28377.158,-28377.158,-100.0,UNFCCC CRT 2026,category names
+2023,1.A.5,Other (Not specified elsewhere),Liquid fuels,0.0,0.0,71923.31,-71923.31,-100.0,UNFCCC CRT 2026,
+2023,1.A.5,Other (Not specified elsewhere),Gaseous fuels,0.0,0.0,20826.368,-20826.368,-100.0,UNFCCC CRT 2026,
+2023,1.A.5,Other (Not specified elsewhere),Biomass,0.0,0.0,5508.142,-5508.142,-100.0,UNFCCC CRT 2026,
+2023,not_combustion,Transformation input other than power and heat (not fuel combustion),Solid fuels,142142.316,142142.316,,,,UNFCCC CRT 2026,IPCC 2006 category definitions
+2023,not_combustion,Transformation input other than power and heat (not fuel combustion),Liquid fuels,755361.224,755361.224,,,,UNFCCC CRT 2026,IPCC 2006 category definitions
+2023,not_combustion,Transformation input other than power and heat (not fuel combustion),Biomass,178.819,178.819,,,,UNFCCC CRT 2026,IPCC 2006 category definitions
+2023,unallocated,Autoproducers (not allocated to a CRT category),Solid fuels,299053.839,299053.839,,,,UNFCCC CRT 2026,author assumption
+2023,unallocated,Autoproducers (not allocated to a CRT category),Liquid fuels,4705.98,4705.98,,,,UNFCCC CRT 2026,author assumption
+2023,unallocated,Autoproducers (not allocated to a CRT category),Gaseous fuels,113974.627,96526.986,,,,UNFCCC CRT 2026,author assumption
+2024,1.A.1.a,Public electricity and heat production,Solid fuels,1090605.986,1090605.986,1168598.95,-77992.964,-6.67,UNFCCC CRT 2026,author assumption
+2024,1.A.1.a,Public electricity and heat production,Liquid fuels,11433.295,11433.295,33427.47,-21994.175,-65.8,UNFCCC CRT 2026,author assumption
+2024,1.A.1.a,Public electricity and heat production,Gaseous fuels,372330.2,315332.592,471474.028,-156141.436,-33.12,UNFCCC CRT 2026,author assumption
+2024,1.A.1.a,Public electricity and heat production,Biomass,857.7,857.7,25139.121,-24281.421,-96.59,UNFCCC CRT 2026,author assumption
+2024,1.A.1.b,Petroleum refining,Liquid fuels,48953.623,48953.623,38405.864,10547.759,27.46,UNFCCC CRT 2026,author assumption
+2024,1.A.1.c,Manufacture of solid fuels and other energy industries,Solid fuels,22074.782,22074.782,123057.017,-100982.235,-82.06,UNFCCC CRT 2026,author assumption
+2024,1.A.1.c,Manufacture of solid fuels and other energy industries,Liquid fuels,7486.838,7486.838,5683.548,1803.29,31.73,UNFCCC CRT 2026,author assumption
+2024,1.A.1.c,Manufacture of solid fuels and other energy industries,Gaseous fuels,126781.994,107373.755,62099.029,45274.726,72.91,UNFCCC CRT 2026,author assumption
+2024,1.A.2.a,Iron and steel,Solid fuels,60293.326,60293.326,58306.144,1987.182,3.41,UNFCCC CRT 2026,category names
+2024,1.A.2.a,Iron and steel,Liquid fuels,6473.85,6473.85,6522.442,-48.592,-0.74,UNFCCC CRT 2026,category names
+2024,1.A.2.a,Iron and steel,Gaseous fuels,14541.363,12315.32,4945.229,7370.091,149.03,UNFCCC CRT 2026,category names
+2024,1.A.2.a,Iron and steel,Biomass,0.341,0.341,0.0,0.341,,UNFCCC CRT 2026,category names
+2024,1.A.2.b,Non-ferrous metals,Liquid fuels,4206.306,4206.306,4475.768,-269.462,-6.02,UNFCCC CRT 2026,category names
+2024,1.A.2.b,Non-ferrous metals,Biomass,3.181,3.181,92.353,-89.172,-96.56,UNFCCC CRT 2026,category names
+2024,1.A.2.c,Chemicals,Solid fuels,6383.827,6383.827,6532.796,-148.969,-2.28,UNFCCC CRT 2026,category names
+2024,1.A.2.c,Chemicals,Liquid fuels,916.544,916.544,904.763,11.781,1.3,UNFCCC CRT 2026,category names
+2024,1.A.2.c,Chemicals,Gaseous fuels,21095.35,17865.999,17865.999,0.0,0.0,UNFCCC CRT 2026,category names
+2024,1.A.2.c,Chemicals,Biomass,0.056,0.056,1.641,-1.585,-96.59,UNFCCC CRT 2026,category names
+2024,1.A.2.d,"Pulp, paper and print",Solid fuels,19.581,19.581,19.637,-0.056,-0.29,UNFCCC CRT 2026,category names
+2024,1.A.2.d,"Pulp, paper and print",Liquid fuels,203.87,203.87,201.167,2.703,1.34,UNFCCC CRT 2026,category names
+2024,1.A.2.d,"Pulp, paper and print",Gaseous fuels,1299.841,1100.857,1100.857,0.0,0.0,UNFCCC CRT 2026,category names
+2024,1.A.2.e,"Food processing, beverages and tobacco",Solid fuels,1378.387,1378.387,1218.482,159.905,13.12,UNFCCC CRT 2026,category names
+2024,1.A.2.e,"Food processing, beverages and tobacco",Liquid fuels,3680.591,3680.591,3604.707,75.884,2.11,UNFCCC CRT 2026,category names
+2024,1.A.2.e,"Food processing, beverages and tobacco",Gaseous fuels,10128.631,8578.104,8578.104,0.0,0.0,UNFCCC CRT 2026,category names
+2024,1.A.2.e,"Food processing, beverages and tobacco",Biomass,231.096,231.096,0.0,231.096,,UNFCCC CRT 2026,category names
+2024,1.A.2.f,Non-metallic minerals,Solid fuels,32861.896,32861.896,32951.107,-89.211,-0.27,UNFCCC CRT 2026,category names
+2024,1.A.2.f,Non-metallic minerals,Liquid fuels,5878.238,5878.238,5616.611,261.627,4.66,UNFCCC CRT 2026,category names
+2024,1.A.2.f,Non-metallic minerals,Gaseous fuels,10508.087,8899.472,8899.472,0.0,0.0,UNFCCC CRT 2026,category names
+2024,1.A.2.g,Other,Solid fuels,4180.675,4180.675,4019.244,161.431,4.02,UNFCCC CRT 2026,category names
+2024,1.A.2.g,Other,Liquid fuels,21067.562,21067.562,19967.587,1099.975,5.51,UNFCCC CRT 2026,category names
+2024,1.A.2.g,Other,Gaseous fuels,12334.567,10446.347,10446.347,-0.0,-0.0,UNFCCC CRT 2026,category names
+2024,1.A.2.g,Other,Biomass,52.882,52.882,1548.453,-1495.571,-96.58,UNFCCC CRT 2026,category names
+2024,1.A.3.a,Domestic aviation,Liquid fuels,17123.0,17123.0,15346.373,1776.627,11.58,UNFCCC CRT 2026,category names
+2024,1.A.3.b,Road transportation,Liquid fuels,355522.7,355522.7,355214.851,307.849,0.09,UNFCCC CRT 2026,category names
+2024,1.A.3.b,Road transportation,Gaseous fuels,5615.8,4756.13,0.0,4756.13,,UNFCCC CRT 2026,category names
+2024,1.A.3.c,Railways,Solid fuels,591.8,591.8,0.0,591.8,,UNFCCC CRT 2026,category names
+2024,1.A.3.c,Railways,Liquid fuels,62590.9,62590.9,62619.912,-29.012,-0.05,UNFCCC CRT 2026,category names
+2024,1.A.3.d,Domestic Navigation,Liquid fuels,889.4,889.4,935.804,-46.404,-4.96,UNFCCC CRT 2026,category names
+2024,1.A.3.e,Other transportation,Liquid fuels,244.1,244.1,7495.156,-7251.056,-96.74,UNFCCC CRT 2026,category names
+2024,1.A.3.e,Other transportation,Gaseous fuels,2390.9,2024.926,17896.54,-15871.614,-88.69,UNFCCC CRT 2026,category names
+2024,1.A.4.a,Commercial/institutional,Solid fuels,16956.8,16956.8,11568.469,5388.331,46.58,UNFCCC CRT 2026,category names
+2024,1.A.4.a,Commercial/institutional,Liquid fuels,15831.6,15831.6,15805.506,26.094,0.17,UNFCCC CRT 2026,category names
+2024,1.A.4.a,Commercial/institutional,Gaseous fuels,45291.4,38358.062,38358.062,-0.0,-0.0,UNFCCC CRT 2026,category names
+2024,1.A.4.a,Commercial/institutional,Biomass,170.9,170.9,3527.866,-3356.966,-95.16,UNFCCC CRT 2026,category names
+2024,1.A.4.b,Residential,Solid fuels,115471.9,115471.9,108263.873,7208.027,6.66,UNFCCC CRT 2026,category names
+2024,1.A.4.b,Residential,Liquid fuels,54244.1,54244.1,53237.61,1006.49,1.89,UNFCCC CRT 2026,category names
+2024,1.A.4.b,Residential,Gaseous fuels,255284.8,216204.931,216204.931,0.0,0.0,UNFCCC CRT 2026,category names
+2024,1.A.4.b,Residential,Biomass,682.6,682.6,5856.246,-5173.646,-88.34,UNFCCC CRT 2026,category names
+2024,1.A.4.c,Agriculture/forestry/fishing,Solid fuels,5023.8,5023.8,4959.377,64.423,1.3,UNFCCC CRT 2026,category names
+2024,1.A.4.c,Agriculture/forestry/fishing,Liquid fuels,14047.3,14047.3,54650.622,-40603.322,-74.3,UNFCCC CRT 2026,category names
+2024,1.A.4.c,Agriculture/forestry/fishing,Gaseous fuels,5920.1,5013.815,5013.815,0.0,0.0,UNFCCC CRT 2026,category names
+2024,1.A.4.c,Agriculture/forestry/fishing,Biomass,172.5,172.5,5056.488,-4883.988,-96.59,UNFCCC CRT 2026,category names
+2024,1.A.5,Other (Not specified elsewhere),Solid fuels,0.0,0.0,2118.433,-2118.433,-100.0,UNFCCC CRT 2026,category names
+2024,1.A.5,Other (Not specified elsewhere),Liquid fuels,0.0,0.0,50214.585,-50214.585,-100.0,UNFCCC CRT 2026,
+2024,1.A.5,Other (Not specified elsewhere),Biomass,0.0,0.0,3673.702,-3673.702,-100.0,UNFCCC CRT 2026,
+2024,not_combustion,Transformation input other than power and heat (not fuel combustion),Solid fuels,184155.1,184155.1,,,,UNFCCC CRT 2026,IPCC 2006 category definitions
+2024,not_combustion,Transformation input other than power and heat (not fuel combustion),Liquid fuels,817462.3,817462.3,,,,UNFCCC CRT 2026,IPCC 2006 category definitions
+2024,not_combustion,Transformation input other than power and heat (not fuel combustion),Biomass,159.2,159.2,,,,UNFCCC CRT 2026,IPCC 2006 category definitions
+2024,unallocated,Autoproducers (not allocated to a CRT category),Solid fuels,76133.3,76133.3,,,,UNFCCC CRT 2026,author assumption
+2024,unallocated,Autoproducers (not allocated to a CRT category),Liquid fuels,21586.8,21586.8,,,,UNFCCC CRT 2026,author assumption
+2024,unallocated,Autoproducers (not allocated to a CRT category),Gaseous fuels,184364.7,156141.436,,,,UNFCCC CRT 2026,author assumption
