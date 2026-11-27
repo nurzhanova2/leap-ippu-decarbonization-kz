@@ -8,9 +8,8 @@ English version: [abstract_draft_en.md](abstract_draft_en.md).
 
 ## Авторы и организации
 
-Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
-¹ Astana IT University, Astana, Kazakhstan  
-² Harvard University, Cambridge, USA
+Zarina Nurzhanova, Ayagoz Khamzina, Nurkhat Zhakiyev  
+Astana IT University, Astana, Kazakhstan
 
 ## Рабочий перевод article abstract — сценарная версия
 

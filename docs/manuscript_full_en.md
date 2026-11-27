@@ -1,8 +1,7 @@
 # Industrial process emissions in Kazakhstan: inventory harmonisation and exploratory LEAP pathways to 2050
 
-Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
-¹ Astana IT University, Astana, Kazakhstan  
-² Harvard University, Cambridge, USA
+Zarina Nurzhanova, Ayagoz Khamzina, Nurkhat Zhakiyev  
+Astana IT University, Astana, Kazakhstan
 
 Corresponding author: [to be confirmed]; e-mail: [to be confirmed]
 

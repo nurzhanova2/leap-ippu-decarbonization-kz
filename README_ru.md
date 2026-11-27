@@ -6,9 +6,8 @@
 
 **Language:** [Русский](README_ru.md) · [English](README.md)
 
-Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
-¹ Astana IT University, Astana, Kazakhstan  
-² Harvard University, Cambridge, USA
+Zarina Nurzhanova, Ayagoz Khamzina, Nurkhat Zhakiyev  
+Astana IT University, Astana, Kazakhstan
 
 [![Статус — рукопись для журнала в черновике](https://img.shields.io/badge/статус-рукопись%20для%20журнала%20в%20черновике-2e7d32)](docs/manuscript_full_ru.md)
 [![Охват — Казахстан, 1990–2024](https://img.shields.io/badge/охват-Казахстан%2C%201990–2024-1565c0)](docs/manuscript_full_ru.md)

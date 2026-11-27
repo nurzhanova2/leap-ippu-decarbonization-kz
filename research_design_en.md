@@ -6,9 +6,8 @@
 
 **Industrial process emissions in Kazakhstan: inventory harmonisation and exploratory LEAP pathways to 2050.**
 
-Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
-¹ Astana IT University, Astana, Kazakhstan  
-² Harvard University, Cambridge, USA
+Zarina Nurzhanova, Ayagoz Khamzina, Nurkhat Zhakiyev  
+Astana IT University, Astana, Kazakhstan
 
 This is the title of the journal manuscript ([English](docs/manuscript_full_en.md), [Russian](docs/manuscript_full_ru.md)). The accepted IAMC 2026 abstract (talk on 18 November 2026, session NATIONAL-4) is titled "LEAP-Based modeling of Decarbonization pathways in the IPPU sector of Kazakhstan"; the manuscript follows its methodology (see [Archived conference design](#archived-conference-design-crt-2025)). The article combines a historical analysis of the national inventory with transparent LEAP IPPU scenario pathways from the 2024 base year to 2050. The pathways are not national forecasts or least-cost optimisation results.
 

@@ -6,9 +6,8 @@ English version: [research_design_en.md](research_design_en.md).
 
 **Процессные выбросы промышленности Казахстана: согласование кадастровых данных и исследовательские сценарии LEAP до 2050 г.**
 
-Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
-¹ Astana IT University, Astana, Kazakhstan  
-² Harvard University, Cambridge, USA
+Zarina Nurzhanova, Ayagoz Khamzina, Nurkhat Zhakiyev  
+Astana IT University, Astana, Kazakhstan
 
 Это название журнальной рукописи ([на русском](docs/manuscript_full_ru.md), [на английском](docs/manuscript_full_en.md)). Принятая аннотация IAMC 2026 (доклад 18 ноября 2026 г., сессия NATIONAL-4) называется «LEAP-Based modeling of Decarbonization pathways in the IPPU sector of Kazakhstan»; рукопись следует её методологии (см. [архивный дизайн конференционной версии](#архивный-дизайн-конференционной-версии-crt-2025)). Статья объединяет исторический анализ национального кадастра и прозрачные сценарные траектории IPPU в LEAP от базового 2024 г. до 2050 г. Траектории не являются национальным прогнозом или результатом оптимизации по минимуму затрат.
 

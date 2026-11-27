@@ -1,8 +1,7 @@
 # Процессные выбросы промышленности Казахстана: согласование кадастровых данных и исследовательские сценарии LEAP до 2050 г.
 
-Zarina Nurzhanova¹, Ayagoz Khamzina¹, Nurkhat Zhakiyev²˒¹  
-¹ Astana IT University, Astana, Kazakhstan  
-² Harvard University, Cambridge, USA
+Zarina Nurzhanova, Ayagoz Khamzina, Nurkhat Zhakiyev  
+Astana IT University, Astana, Kazakhstan
 
 Автор для корреспонденции: [to be confirmed]; e-mail: [to be confirmed]
 
